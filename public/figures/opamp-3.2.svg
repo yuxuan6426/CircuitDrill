@@ -1,2 +1,45 @@
-<?xml version="1.0" encoding="utf-8" ?>
-<svg baseProfile="full" height="370" version="1.1" viewBox="0 0 1050 370" width="1050" xmlns="http://www.w3.org/2000/svg" xmlns:ev="http://www.w3.org/2001/xml-events" xmlns:xlink="http://www.w3.org/1999/xlink"><defs /><rect fill="#ffffff" height="370" width="1050" x="0" y="0" /><g fill="none" stroke="#233c51" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.7"><polygon fill="#f9fbfc" points="625,132 625,258 765,195" /><circle cx="60" cy="85" fill="#ffffff" r="5.0" /><polyline points="60,85 145,85" stroke="#233c51" /><polyline points="145,85 171.0,85" stroke="#233c51" /><rect fill="white" height="20" width="78.0" x="171.0" y="75" /><polyline points="249.0,85 275,85" stroke="#233c51" /><polyline points="275,85 485,85 485,164" stroke="#233c51" /><circle cx="60" cy="165" fill="#ffffff" r="5.0" /><polyline points="60,165 145,165" stroke="#233c51" /><polyline points="145,165 171.0,165" stroke="#233c51" /><rect fill="white" height="20" width="78.0" x="171.0" y="155" /><polyline points="249.0,165 275,165" stroke="#233c51" /><polyline points="275,165 485,165 485,164" stroke="#233c51" /><circle cx="60" cy="255" fill="#ffffff" r="5.0" /><polyline points="60,255 145,255" stroke="#233c51" /><polyline points="145,255 171.0,255" stroke="#233c51" /><rect fill="white" height="20" width="78.0" x="171.0" y="245" /><polyline points="249.0,255 275,255" stroke="#233c51" /><polyline points="275,255 485,255 485,164" stroke="#233c51" /><polyline points="485,164 625,164" stroke="#233c51" /><circle cx="485" cy="164" fill="#116b78" r="4.3" stroke="none" /><polyline points="485,164 485,45 555,45" stroke="#233c51" /><polyline points="555,45 585.0,45" stroke="#233c51" /><rect fill="white" height="20" width="90.0" x="585.0" y="35" /><polyline points="675.0,45 705,45" stroke="#233c51" /><polyline points="705,45 835,45 835,195 765,195" stroke="#233c51" /><circle cx="835" cy="195" fill="#116b78" r="4.3" stroke="none" /><polyline points="835,195 960,195" stroke="#233c51" /><circle cx="960" cy="195" fill="#ffffff" r="5.0" /><polyline points="625,231 575,231" stroke="#233c51" /><polyline points="575,231 575,243.2" stroke="#233c51" /><rect fill="white" height="36.6" width="18" x="566" y="243.2" /><polyline points="575,279.8 575,292" stroke="#233c51" /><polyline points="575,292 575,302" stroke="#233c51" /><polyline points="559,302 591,302" stroke="#233c51" /><polyline points="565,308 585,308" stroke="#233c51" /><polyline points="571,314 579,314" stroke="#233c51" /></g><text fill="#116b78" font-family="Times New Roman,SimSun,serif" font-size="25" font-weight="normal" text-anchor="middle" x="680" y="202">A</text><text fill="#233c51" font-family="Times New Roman,SimSun,serif" font-size="23" font-weight="normal" text-anchor="start" x="637" y="165">−</text><text fill="#233c51" font-family="Times New Roman,SimSun,serif" font-size="23" font-weight="normal" text-anchor="start" x="637" y="239">+</text><text fill="#233c51" font-family="Times New Roman,SimSun,serif" font-size="21" font-weight="normal" text-anchor="start" x="80" y="70">v11</text><text fill="#233c51" font-family="Times New Roman,SimSun,serif" font-size="19" font-weight="normal" text-anchor="middle" x="210.0" y="67">R1 = 20 kΩ</text><text fill="#233c51" font-family="Times New Roman,SimSun,serif" font-size="21" font-weight="normal" text-anchor="start" x="80" y="150">v12</text><text fill="#233c51" font-family="Times New Roman,SimSun,serif" font-size="19" font-weight="normal" text-anchor="middle" x="210.0" y="147">R2 = 10 kΩ</text><text fill="#233c51" font-family="Times New Roman,SimSun,serif" font-size="21" font-weight="normal" text-anchor="start" x="80" y="240">v13</text><text fill="#233c51" font-family="Times New Roman,SimSun,serif" font-size="19" font-weight="normal" text-anchor="middle" x="210.0" y="237">R3 = 500 kΩ</text><text fill="#233c51" font-family="Times New Roman,SimSun,serif" font-size="19" font-weight="normal" text-anchor="middle" x="630.0" y="27">Rf = 100 kΩ</text><text fill="#233c51" font-family="Times New Roman,SimSun,serif" font-size="22" font-weight="normal" text-anchor="start" x="971" y="185">vo</text><text fill="#233c51" font-family="Times New Roman,SimSun,serif" font-size="19" font-weight="normal" text-anchor="start" x="595" y="266.5">Rp ≈ 6.17 kΩ</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 546 214" role="img">
+  <title>反相加法器</title>
+  <rect width="546" height="214" fill="white"/>
+  <g fill="none" stroke="#202020" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round">
+    <circle cx="34" cy="92" r="3" fill="white"/>
+    <polyline points="37,92 94,92"/>
+    <rect x="94" y="86" width="50" height="12"/>
+    <polyline points="144,92 218,92"/>
+    <circle cx="34" cy="128" r="3" fill="white"/>
+    <polyline points="37,128 94,128"/>
+    <rect x="94" y="122" width="50" height="12"/>
+    <polyline points="144,128 218,128"/>
+    <circle cx="34" cy="164" r="3" fill="white"/>
+    <polyline points="37,164 94,164"/>
+    <rect x="94" y="158" width="50" height="12"/>
+    <polyline points="144,164 218,164"/>
+    <polyline points="218,92 218,164"/>
+    <circle cx="218" cy="92" r="3" fill="#202020"/>
+    <circle cx="218" cy="128" r="3" fill="#202020"/>
+    <polyline points="218,128 285,128"/>
+    <polyline points="285,111 285,182 368,146 285,111"/>
+    <polyline points="285,164 270,164 270,191"/>
+    <polyline points="261,191 279,191"/>
+    <polyline points="264,195 276,195"/>
+    <polyline points="267,199 273,199"/>
+    <polyline points="218,92 218,47 279,47"/>
+    <rect x="279" y="40" width="54" height="14"/>
+    <polyline points="333,47 397,47 397,146"/>
+    <polyline points="368,146 475,146"/>
+    <circle cx="397" cy="146" r="3" fill="#202020"/>
+    <circle cx="478" cy="146" r="3" fill="white"/>
+  </g>
+  <g fill="#202020" font-family="Times New Roman, SimSun, serif">
+    <text x="23" y="88" text-anchor="start" font-size="17" font-style="italic">v<tspan baseline-shift="sub" font-size="70%">11</tspan></text>
+    <text x="120" y="81" text-anchor="middle" font-size="17" font-style="italic">R<tspan baseline-shift="sub" font-size="70%">1</tspan></text>
+    <text x="23" y="124" text-anchor="start" font-size="17" font-style="italic">v<tspan baseline-shift="sub" font-size="70%">12</tspan></text>
+    <text x="120" y="117" text-anchor="middle" font-size="17" font-style="italic">R<tspan baseline-shift="sub" font-size="70%">2</tspan></text>
+    <text x="23" y="160" text-anchor="start" font-size="17" font-style="italic">v<tspan baseline-shift="sub" font-size="70%">13</tspan></text>
+    <text x="120" y="153" text-anchor="middle" font-size="17" font-style="italic">R<tspan baseline-shift="sub" font-size="70%">3</tspan></text>
+    <text x="292" y="133" text-anchor="start" font-size="17">−</text>
+    <text x="292" y="170" text-anchor="start" font-size="17">+</text>
+    <text x="306" y="34" text-anchor="middle" font-size="17" font-style="italic">R<tspan baseline-shift="sub" font-size="70%">F</tspan></text>
+    <text x="489" y="150" text-anchor="start" font-size="17" font-style="italic">v<tspan baseline-shift="sub" font-size="70%">o</tspan></text>
+  </g>
+</svg>

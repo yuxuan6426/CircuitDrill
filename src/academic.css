@@ -901,3 +901,46 @@ footer {
 .table-scroll tr:nth-child(even) {
   background: #f7f9f8;
 }
+
+.answer-options {
+  margin: 14px 0 20px;
+}
+.answer-option {
+  margin: 0;
+  border-top: 1px solid var(--line);
+}
+.answer-option:last-child {
+  border-bottom: 1px solid var(--line);
+}
+.answer-option > summary {
+  cursor: pointer;
+  padding: 12px 2px;
+}
+.answer-option > .solution {
+  margin-top: 0;
+  padding: 0 2px 12px;
+}
+.grading-answer {
+  color: var(--ink);
+}
+.grading-answer p,
+.grading-answer .katex-display {
+  margin-block: 0.65rem;
+}
+@media (max-width: 600px) {
+  .grading-answer .katex-display > .katex {
+    font-size: 1.08em;
+  }
+  .grading-answer .table-scroll th,
+  .grading-answer .table-scroll td {
+    padding-inline: 7px;
+  }
+}
+.question-source {
+  margin: 20px 0 8px;
+  color: var(--muted);
+  font-size: 0.86em;
+}
+.question-source > summary {
+  cursor: pointer;
+}

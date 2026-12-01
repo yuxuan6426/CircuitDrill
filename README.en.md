@@ -12,9 +12,9 @@ A reference answer and practice site for electronic circuits coursework.
 | 7 · Digital circuits | 7.2, 7.4, 7.5, 7.7 |
 | 8 · Combinational logic | 8.2, 8.6, 8.13(a), 8.16, supplemental referee voting circuit |
 
-The site contains **17 numbered exercises and one supplemental problem**. The classroom version of 8.16 asks for a one-bit full adder using a 74138 decoder and NAND gates.
+The site contains **17 numbered exercises and one supplemental problem**.
 
-Search by exercise number, open the problem, then reveal the reference answer, worked solution, and grading points. The training modes cover key-result checks, written practice, and common misconceptions. Progress is stored in the current browser. Use Settings to export or restore a JSON backup.
+Search by exercise number. Open the marking answer for concise steps and figures, or the detailed explanation for derivations, truth tables, and common mistakes. The training modes cover key-result checks, written practice, and common misconceptions. Progress is stored in the current browser. Use Settings to export or restore a JSON backup.
 
 ![CircuitDrill desktop overview](docs/assets/overview.png)
 

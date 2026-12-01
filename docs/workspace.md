@@ -1,6 +1,6 @@
 # 题源与维护
 
-教材为梁明理、孙尽尧等《电子线路》（第六版），高等教育出版社。题号按课程清单和课堂板书，题面保留原件的条件、参数和小问。解答中的速刷检查点与阅卷要点独立于题面。[出版社书目及目录](https://xuanshu.hep.com.cn/front/book/findBookDetails?bookId=5c4752eef18f967ee7f37dea)
+教材为梁明理、孙尽尧等《电子线路》（第六版），高等教育出版社。题号按课程清单和课堂板书，题面保留原件的条件、参数和小问。题目页末尾可展开题源与课程要求。[出版社书目及目录](https://xuanshu.hep.com.cn/front/book/findBookDetails?bookId=5c4752eef18f967ee7f37dea)
 
 | 章节 | 核对原件 | 题图 |
 | --- | --- | --- |
@@ -17,7 +17,7 @@
 ## 修改题库
 
 1. 在 `sources/questions.json` 维护原题、可选题图、速刷检查点、易错辨析和引用出处。
-2. 在 `sources/solutions/<题号>.md` 维护推导和阅卷要点。图放在 `public/figures/`，正文引用使用相对路径。
+2. 在 `sources/grading/<题号>.md` 维护答题卡式标准答案，在 `sources/solutions/<题号>.md` 维护详细推导和阅卷要点。图放在 `public/figures/`，正文引用使用相对路径。
 3. 运行 `npm run bank`、`npm run lint`、`npm test`、`npm run build`，将源文件与生成的 `src/data/bank.json` 同步提交。
 4. GitHub Actions 构建并发布 `main` 到项目子路径 `/CircuitDrill/`。
 

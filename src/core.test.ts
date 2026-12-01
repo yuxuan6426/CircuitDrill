@@ -56,6 +56,11 @@ describe("electronic circuits training", () => {
 
   it("renders all authored formulas", () => {
     for (const q of bank.questions) {
+      const variant = answer(q, "primary");
+      expect(variant.grading, q.id).toBeTruthy();
+      expect(variant.grading!.length, q.id).toBeLessThan(
+        variant.solution.length,
+      );
       const body = [
         q.prompt,
         q.check,
@@ -63,7 +68,8 @@ describe("electronic circuits training", () => {
         q.judgment.correct,
         q.judgment.incorrect,
         q.judgment.reason,
-        answer(q, "primary").solution,
+        variant.solution,
+        variant.grading,
       ].join("\n");
       for (const formula of body.matchAll(
         /\$\$([\s\S]*?)\$\$|\$([^$\n]+)\$/g,
@@ -108,6 +114,40 @@ describe("electronic circuits training", () => {
       eligible(wrong, { ...config, filter: "wrong" }).map((q) => q.id),
     ).toEqual(["1.8"]);
     expect(wrong.progress["1.8:common"].due).toBe("2026-11-10");
+  });
+
+  it("upgrades version one coursework without resetting progress or an unfinished draft", () => {
+    const legacy = initial();
+    legacy.bank = {
+      ...bank,
+      bankVersion: 1,
+      questions: bank.questions.map((q) => ({
+        ...q,
+        variants: q.variants.map(({ id, solution, revision }) => ({
+          id,
+          solution,
+          revision,
+        })),
+      })),
+    };
+    const practiced = rate(start(legacy, config, "1.8"), "wrong");
+    const started = start(practiced, config, "8.16");
+    const saved = {
+      ...started,
+      session: { ...started.session!, draft: "3,5" },
+    };
+    const restored = importData(JSON.stringify(saved));
+    expect(restored.type).toBe("backup");
+    expect(restored.data).toEqual({ ...saved, bank });
+
+    const custom = {
+      ...legacy.bank,
+      questions: legacy.bank.questions.slice(0, 1),
+    };
+    expect(importData(JSON.stringify(custom))).toEqual({
+      type: "bank",
+      data: custom,
+    });
   });
 
   it("preserves unfinished drafts and rejects unrelated backups", () => {

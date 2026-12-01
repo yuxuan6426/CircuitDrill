@@ -3,6 +3,7 @@ import bankData from "./data/bank.json";
 const variantSchema = z.object({
   id: z.enum(["common", "primary", "alternate"]),
   solution: z.string().min(1),
+  grading: z.string().min(1).optional(),
   revision: z.number().int().positive(),
 });
 export const bankSchema = z

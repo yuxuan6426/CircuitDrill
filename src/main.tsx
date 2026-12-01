@@ -1,7 +1,7 @@
 import { Overview } from "./Overview";
 import { StatsDetails } from "./StatsDetails";
 import { createRoot } from "react-dom/client";
-import { useState } from "react";
+import { useId, useState } from "react";
 import {
   BookOpen,
   ArrowRight,
@@ -53,7 +53,7 @@ function MathText({ text }: { text: string }) {
           <div
             className="table-scroll"
             role="region"
-            aria-label="真值表"
+            aria-label="表格"
             tabIndex={0}
           >
             <table>{children}</table>
@@ -132,44 +132,69 @@ function Reference({
   q,
   profile,
   showCheck = false,
+  reveal = false,
 }: {
   q: Question;
   profile: Profile;
   showCheck?: boolean;
+  reveal?: boolean;
 }) {
   const variant = answer(q, profile);
+  const answerGroup = useId();
+  const check = showCheck && (
+    <div className="reference-answer">
+      <p className="eyebrow">关键结果的输入写法</p>
+      <Code text={q.expected} />
+    </div>
+  );
+
   return (
-    <>
-      <div className="eyebrow">参考结论</div>
-      <div className="reference-answer">
-        <MathText text={q.result} />
-        {showCheck && (
-          <>
-            <p className="eyebrow">关键结果的输入写法</p>
-            <Code text={q.expected} />
-          </>
-        )}
-      </div>
-      <details className="explanation">
-        <summary>展开规范解答与阅卷要点</summary>
+    <div className="answer-options">
+      {variant.grading && (
+        <details name={answerGroup} className="answer-option" open={reveal}>
+          <summary>标准阅卷答案</summary>
+          <div className="solution grading-answer">
+            <MathText text={variant.grading} />
+            {check}
+          </div>
+        </details>
+      )}
+      <details
+        name={answerGroup}
+        className="answer-option explanation"
+        open={reveal && !variant.grading}
+      >
+        <summary>详细解析</summary>
         <div className="solution">
+          {!variant.grading && (
+            <div className="reference-answer">
+              <MathText text={q.result} />
+            </div>
+          )}
           <MathText text={variant.solution} />
+          {check}
         </div>
       </details>
-      <details>
-        <summary>题源与改编说明</summary>
-        <p>
-          {q.source.section} · {q.source.page} · {exerciseNumber(q)}
-        </p>
-        <p>
-          <a href="https://github.com/yuxuan6426/CircuitDrill/blob/main/docs/workspace.md">
-            查看题源与整理说明
-          </a>
-        </p>
-      </details>
-    </>
+    </div>
   );
 }
+
+function QuestionSource({ q }: { q: Question }) {
+  return (
+    <details className="question-source">
+      <summary>题源与课程要求</summary>
+      <p>
+        {q.source.section} · {q.source.page} · {exerciseNumber(q)}
+      </p>
+      <p>
+        <a href="https://github.com/yuxuan6426/CircuitDrill/blob/main/docs/workspace.md">
+          查看各题来源与课程要求
+        </a>
+      </p>
+    </details>
+  );
+}
+
 const defaults: Config = {
   profile: "primary",
   mode: "input",
@@ -521,9 +546,11 @@ function App() {
                           )
                         )}
                         <Reference
+                          key={q.id}
                           q={q}
                           profile={session.config.profile}
                           showCheck={session.config.mode === "input"}
+                          reveal
                         />
                         {!session.rated ? (
                           <div className="assessment">
@@ -560,6 +587,7 @@ function App() {
                             下一题 <ArrowRight size={16} />
                           </button>
                         )}
+                        <QuestionSource q={q} />
                       </>
                     )}
                   </div>
@@ -937,9 +965,7 @@ function App() {
                 />
                 自评后自动进入下一题
               </label>
-              <p>
-                输入速刷核对指定的关键结果，纸笔默写按解答中的阅卷要点自评。
-              </p>
+              <p>输入速刷核对指定结果，纸笔默写可对照标准阅卷答案自评。</p>
             </section>
             <section className="panel">
               <h2>备份与恢复</h2>
@@ -1081,10 +1107,7 @@ function App() {
             </button>
             <small>{exerciseNumber(detail)}</small>
             <Prompt q={detail} />
-            <details className="explanation">
-              <summary>查看参考答案</summary>
-              <Reference q={detail} profile={s.settings.profile} />
-            </details>
+            <Reference q={detail} profile={s.settings.profile} />
             <button
               className="primary"
               onClick={() =>
@@ -1096,6 +1119,7 @@ function App() {
             >
               练习这一题
             </button>
+            <QuestionSource q={detail} />
           </section>
         </div>
       )}
