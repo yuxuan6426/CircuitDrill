@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1170" height="630" viewBox="0 0 1170 630" role="img" aria-label="电子线路电路示意图">
+<rect width="1170" height="630" fill="#fff"/>
+<line x1="85" y1="310" x2="210" y2="310" stroke="#273e55" stroke-width="2.6"/>
+<line x1="115" y1="310" x2="128.5" y2="310" stroke="#273e55" stroke-width="2.6"/>
+<rect x="128.5" y="300" width="58" height="20" stroke="#273e55" stroke-width="2.6" fill="#fff"/>
+<line x1="186.5" y1="310" x2="200" y2="310" stroke="#273e55" stroke-width="2.6"/>
+<text x="157.5" y="288" text-anchor="middle" font-family="Times New Roman, Noto Serif CJK SC, SimSun, serif" font-size="22" fill="#273e55" style="">R<tspan font-size="70%" baseline-shift="sub">s</tspan></text>
+<line x1="85" y1="310" x2="85" y2="402" stroke="#273e55" stroke-width="2.6"/>
+<circle cx="85" cy="432" r="26" fill="#ffffff" stroke="#273e55" stroke-width="2.4"/>
+<line x1="85" y1="458" x2="85" y2="552" stroke="#273e55" stroke-width="2.6"/>
+<text x="85" y="440" text-anchor="middle" font-family="Times New Roman, Noto Serif CJK SC, SimSun, serif" font-size="31" fill="#273e55" style="">~</text>
+<text x="39" y="429" text-anchor="middle" font-family="Times New Roman, Noto Serif CJK SC, SimSun, serif" font-size="22" fill="#273e55" style="">+</text>
+<text x="39" y="464" text-anchor="middle" font-family="Times New Roman, Noto Serif CJK SC, SimSun, serif" font-size="22" fill="#273e55" style="">−</text>
+<text x="37" y="447" text-anchor="end" font-family="Times New Roman, Noto Serif CJK SC, SimSun, serif" font-size="23" fill="#273e55" style="font-style:italic;">v<tspan font-size="70%" baseline-shift="sub">s</tspan></text>
+<line x1="210" y1="310" x2="420" y2="310" stroke="#273e55" stroke-width="2.6"/>
+<circle cx="420" cy="310" r="4.4" fill="#273e55" stroke="#273e55" stroke-width="0"/>
+<line x1="280" y1="310" x2="280" y2="377" stroke="#273e55" stroke-width="2.6"/>
+<line x1="280" y1="377" x2="280" y2="400.0" stroke="#273e55" stroke-width="2.6"/>
+<rect x="270" y="400.0" width="20" height="56" stroke="#273e55" stroke-width="2.6" fill="#fff"/>
+<line x1="280" y1="456.0" x2="280" y2="479" stroke="#273e55" stroke-width="2.6"/>
+<text x="261" y="435.0" text-anchor="end" font-family="Times New Roman, Noto Serif CJK SC, SimSun, serif" font-size="22" fill="#273e55" style="">R<tspan font-size="70%" baseline-shift="sub">B1</tspan></text>
+<line x1="280" y1="479" x2="280" y2="552" stroke="#273e55" stroke-width="2.6"/>
+<line x1="360" y1="310" x2="360" y2="377" stroke="#273e55" stroke-width="2.6"/>
+<line x1="360" y1="377" x2="360" y2="400.0" stroke="#273e55" stroke-width="2.6"/>
+<rect x="350" y="400.0" width="20" height="56" stroke="#273e55" stroke-width="2.6" fill="#fff"/>
+<line x1="360" y1="456.0" x2="360" y2="479" stroke="#273e55" stroke-width="2.6"/>
+<text x="380" y="435.0" text-anchor="start" font-family="Times New Roman, Noto Serif CJK SC, SimSun, serif" font-size="22" fill="#273e55" style="">R<tspan font-size="70%" baseline-shift="sub">B2</tspan></text>
+<line x1="360" y1="479" x2="360" y2="552" stroke="#273e55" stroke-width="2.6"/>
+<circle cx="280" cy="310" r="4.4" fill="#273e55" stroke="#273e55" stroke-width="0"/>
+<circle cx="360" cy="310" r="4.4" fill="#273e55" stroke="#273e55" stroke-width="0"/>
+<line x1="420" y1="310" x2="516.0" y2="310" stroke="#273e55" stroke-width="2.6"/>
+<rect x="516.0" y="300" width="58" height="20" stroke="#273e55" stroke-width="2.6" fill="#fff"/>
+<line x1="574.0" y1="310" x2="670" y2="310" stroke="#273e55" stroke-width="2.6"/>
+<text x="545.0" y="288" text-anchor="middle" font-family="Times New Roman, Noto Serif CJK SC, SimSun, serif" font-size="22" fill="#273e55" style="">r<tspan font-size="70%" baseline-shift="sub">be</tspan></text>
+<line x1="670" y1="310" x2="670" y2="385" stroke="#273e55" stroke-width="2.6"/>
+<circle cx="670" cy="385" r="4.4" fill="#273e55" stroke="#273e55" stroke-width="0"/>
+<line x1="865" y1="170" x2="865" y2="245" stroke="#273e55" stroke-width="2.6"/>
+<circle cx="865" cy="310" r="46" fill="#ffffff" stroke="#273e55" stroke-width="2.4"/>
+<line x1="865" y1="276" x2="865" y2="338" stroke="#273e55" stroke-width="2.7"/>
+<polyline points="872.7306122468523,328.82189375258616 865,338 857.2693877531477,328.82189375258616" fill="none" stroke="#273e55" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="912" y="304" text-anchor="start" font-family="Times New Roman, Noto Serif CJK SC, SimSun, serif" font-size="24" fill="#273e55" style="font-style:italic;">β i<tspan font-size="70%" baseline-shift="sub">b</tspan></text>
+<line x1="865" y1="356" x2="865" y2="385" stroke="#273e55" stroke-width="2.6"/>
+<line x1="670" y1="385" x2="865" y2="385" stroke="#273e55" stroke-width="2.6"/>
+<circle cx="865" cy="385" r="4.4" fill="#273e55" stroke="#273e55" stroke-width="0"/>
+<line x1="865" y1="64" x2="865" y2="89.0" stroke="#273e55" stroke-width="2.6"/>
+<rect x="855" y="89.0" width="20" height="56" stroke="#273e55" stroke-width="2.6" fill="#fff"/>
+<line x1="865" y1="145.0" x2="865" y2="170" stroke="#273e55" stroke-width="2.6"/>
+<text x="885" y="124.0" text-anchor="start" font-family="Times New Roman, Noto Serif CJK SC, SimSun, serif" font-size="22" fill="#273e55" style="">R<tspan font-size="70%" baseline-shift="sub">C</tspan></text>
+<line x1="865" y1="52" x2="865" y2="65" stroke="#273e55" stroke-width="2.6"/>
+<line x1="850.5" y1="65" x2="879.5" y2="65" stroke="#273e55" stroke-width="2.3"/>
+<line x1="855.0" y1="72" x2="875.0" y2="72" stroke="#273e55" stroke-width="2.3"/>
+<line x1="860.0" y1="79" x2="870.0" y2="79" stroke="#273e55" stroke-width="2.3"/>
+<line x1="865" y1="245" x2="865" y2="264" stroke="#273e55" stroke-width="2.6"/>
+<circle cx="865" cy="245" r="4.4" fill="#273e55" stroke="#273e55" stroke-width="0"/>
+<line x1="670" y1="385" x2="670" y2="420" stroke="#273e55" stroke-width="2.6"/>
+<line x1="670" y1="420" x2="670" y2="436.0" stroke="#273e55" stroke-width="2.6"/>
+<rect x="660" y="436.0" width="20" height="56" stroke="#273e55" stroke-width="2.6" fill="#fff"/>
+<line x1="670" y1="492.0" x2="670" y2="508" stroke="#273e55" stroke-width="2.6"/>
+<text x="690" y="471.0" text-anchor="start" font-family="Times New Roman, Noto Serif CJK SC, SimSun, serif" font-size="22" fill="#273e55" style="">R<tspan font-size="70%" baseline-shift="sub">E</tspan></text>
+<line x1="670" y1="508" x2="670" y2="552" stroke="#273e55" stroke-width="2.6"/>
+<line x1="865" y1="245" x2="1018" y2="245" stroke="#273e55" stroke-width="2.6"/>
+<circle cx="1018" cy="245" r="5" fill="#ffffff" stroke="#273e55" stroke-width="2.4"/>
+<text x="1034" y="239" text-anchor="start" font-family="Times New Roman, Noto Serif CJK SC, SimSun, serif" font-size="23" fill="#273e55" style="font-style:italic;">v<tspan font-size="70%" baseline-shift="sub">o1</tspan></text>
+<line x1="865" y1="385" x2="1018" y2="385" stroke="#273e55" stroke-width="2.6"/>
+<circle cx="1018" cy="385" r="5" fill="#ffffff" stroke="#273e55" stroke-width="2.4"/>
+<text x="1034" y="378" text-anchor="start" font-family="Times New Roman, Noto Serif CJK SC, SimSun, serif" font-size="23" fill="#273e55" style="font-style:italic;">v<tspan font-size="70%" baseline-shift="sub">o2</tspan></text>
+<line x1="85" y1="552" x2="1057" y2="552" stroke="#273e55" stroke-width="2.6"/>
+<line x1="670" y1="552" x2="670" y2="565" stroke="#273e55" stroke-width="2.6"/>
+<line x1="655.5" y1="565" x2="684.5" y2="565" stroke="#273e55" stroke-width="2.3"/>
+<line x1="660.0" y1="572" x2="680.0" y2="572" stroke="#273e55" stroke-width="2.3"/>
+<line x1="665.0" y1="579" x2="675.0" y2="579" stroke="#273e55" stroke-width="2.3"/>
+<circle cx="1018" cy="552" r="5" fill="#ffffff" stroke="#273e55" stroke-width="2.4"/>
+<circle cx="1057" cy="552" r="5" fill="#ffffff" stroke="#273e55" stroke-width="2.4"/>
+<text x="1057" y="573" text-anchor="middle" font-family="Times New Roman, Noto Serif CJK SC, SimSun, serif" font-size="18" fill="#273e55" style="">0</text>
+<text x="432" y="284" text-anchor="middle" font-family="Times New Roman, Noto Serif CJK SC, SimSun, serif" font-size="22" fill="#273e55" style="">B</text>
+<text x="880" y="229" text-anchor="middle" font-family="Times New Roman, Noto Serif CJK SC, SimSun, serif" font-size="22" fill="#273e55" style="">C</text>
+<text x="888" y="414" text-anchor="middle" font-family="Times New Roman, Noto Serif CJK SC, SimSun, serif" font-size="22" fill="#273e55" style="">E</text>
+<text x="595" y="266" text-anchor="middle" font-family="Times New Roman, Noto Serif CJK SC, SimSun, serif" font-size="24" fill="#273e55" style="">i<tspan font-size="70%" baseline-shift="sub">b →</tspan></text>
+<circle cx="420" cy="310" r="5" fill="#ffffff" stroke="#273e55" stroke-width="2.4"/>
+<text x="432" y="340" text-anchor="middle" font-family="Times New Roman, Noto Serif CJK SC, SimSun, serif" font-size="20" fill="#273e55" style="">+</text>
+<text x="430" y="537" text-anchor="middle" font-family="Times New Roman, Noto Serif CJK SC, SimSun, serif" font-size="20" fill="#273e55" style="">−</text>
+<text x="431" y="451" text-anchor="start" font-family="Times New Roman, Noto Serif CJK SC, SimSun, serif" font-size="23" fill="#273e55" style="font-style:italic;">v<tspan font-size="70%" baseline-shift="sub">i</tspan></text>
+</svg>

@@ -1,0 +1,354 @@
+[
+  {
+    "id": "1.5",
+    "categoryId": "ch01",
+    "title": "理想二极管限幅电路（a、c）",
+    "prompt": "限幅电路如图 P1.5 所示，设 $D$ 为理想二极管，输入电压 $v_i$ 为正弦波，其振幅大于 $V_R$。试绘出输出电压 $v_o$ 的波形。\n\n![图 P1.5(a)](../../public/figures/p1.5-a.svg)\n\n![图 P1.5(c)](../../public/figures/p1.5-c.svg)",
+    "tags": [
+      "限幅电路"
+    ],
+    "sourcePage": "梁明理、孙尽尧等《电子线路》（第六版），第 40–41 页",
+    "check": "按（a）、（c）的顺序填写 min 或 max，用英文逗号分隔。",
+    "expected": "min,max",
+    "result": "（a）$v_o=\\min(v_i,V_R)$。 （c）$v_o=\\max(v_i,V_R)$。",
+    "judgment": {
+      "correct": "$v_o=\\min(v_i,V_R)$，正峰在 $V_R$ 截平。",
+      "incorrect": "$v_o=\\max(v_i,V_R)$。",
+      "reason": "阴极在输入侧。输入偏低时二极管导通，输出跟随；输入偏高时输出由偏置电阻拉至 $V_R$。"
+    },
+    "figure": ""
+  },
+  {
+    "id": "1.8",
+    "categoryId": "ch01",
+    "title": "求各电路的电流和电压",
+    "prompt": "求图 P1.8 所示的各电路中的电流 $I$ 和电压 $V$（设电路中的二极管均为理想二极管）。\n\n![图 P1.8(a)](../../public/figures/p1.8-a.svg)\n\n![图 P1.8(b)](../../public/figures/p1.8-b.svg)",
+    "tags": [
+      "二极管导通"
+    ],
+    "sourcePage": "梁明理、孙尽尧等《电子线路》（第六版），第 41 页",
+    "check": "按图示箭头，依次输入（a）、（b）两路 $I$ 的 mA 数值，用英文逗号分隔。",
+    "expected": "4,3",
+    "result": "（a）$D_3$ 导通，$I=4\\,\\mathrm{mA}$、$V=1\\,\\mathrm V$。 （b）$D_1$ 导通，$I=3\\,\\mathrm{mA}$、$V=3\\,\\mathrm V$。",
+    "judgment": {
+      "correct": "$D_3$ 导通，$V=1\\,\\mathrm V$，$I=4\\,\\mathrm{mA}$（向上）。",
+      "incorrect": "$D_1$ 先导通并把输出定在 $3\\,\\mathrm V$。",
+      "reason": "公共阳极被上拉时，阴极电位最低的支路先导通。电流为 $(5-1)/1=4\\,\\mathrm{mA}$。"
+    },
+    "figure": ""
+  },
+  {
+    "id": "1.9",
+    "categoryId": "ch01",
+    "title": "稳压管稳压电路",
+    "prompt": "稳压管稳压电路如图 P1.9 所示。已知稳压管的稳定电压 $V_Z=6\\,\\mathrm{V}$，最大稳定电流 $I_{Z\\max}=25\\,\\mathrm{mA}$，最小稳定电流 $I_{Z\\min}=2\\,\\mathrm{mA}$，限流电阻 $R=500\\,\\Omega$。\n\n（1）$V_i=15\\,\\mathrm{V}$、$R_L=2\\,\\mathrm{k}\\Omega$ 时，电路工作是否正常？$V_o=?$\n\n（2）$V_i=10\\,\\mathrm{V}$、$R_L=800\\,\\Omega$ 时，电路工作情况如何？\n\n（3）$V_i=20\\,\\mathrm{V}$、$R_L$ 开路时，电路可能会出现什么情况？为什么？",
+    "tags": [
+      "稳压管"
+    ],
+    "sourcePage": "梁明理、孙尽尧等《电子线路》（第六版），第 41 页",
+    "check": "按（1）到（3）填写稳压假设下 $I_Z$ 的 mA 数值，用英文逗号分隔。",
+    "expected": "15,0.5,28",
+    "result": "（1）正常稳压，$V_o\\simeq6\\,\\mathrm V$，$I_Z=15\\,\\mathrm{mA}$。 （2）试算 $I_Z=0.5\\,\\mathrm{mA}$，无法保证稳压。 （3）试算 $I_Z=28\\,\\mathrm{mA}$，存在过流风险。",
+    "judgment": {
+      "correct": "$I_Z=15\\,\\mathrm{mA}$，处于规定区间，因此 $V_o\\simeq6\\,\\mathrm V$。",
+      "incorrect": "稳压管电流为 $18\\,\\mathrm{mA}$。",
+      "reason": "限流电阻的 $18\\,\\mathrm{mA}$ 分为负载与稳压管两支，须扣去 $3\\,\\mathrm{mA}$ 的负载电流。"
+    },
+    "figure": "figures/p1.9.svg"
+  },
+  {
+    "id": "1.14",
+    "categoryId": "ch01",
+    "title": "由电极电位推断三极管类型",
+    "prompt": "若测得放大电路中某一晶体管三个电极对地的电压分别为 $V_1=-6.2\\,\\mathrm{V}$，$V_2=-6\\,\\mathrm{V}$，$V_3=-9\\,\\mathrm{V}$，试判定晶体管的电极和类型。",
+    "tags": [
+      "晶体管判型"
+    ],
+    "sourcePage": "梁明理、孙尽尧等《电子线路》（第六版），第 42 页",
+    "check": "依次输入端子 1、2、3 的电极字母，用英文逗号分隔，例如 B,C,E。",
+    "expected": "B,E,C",
+    "result": "$1=B,\\ 2=E,\\ 3=C$。按教材常用压降近似，这是 PNP 型锗管。",
+    "judgment": {
+      "correct": "$1=B,\\ 2=E,\\ 3=C$。按教材常用压降近似，这是 PNP 型锗管。",
+      "incorrect": "端子 3 是发射极，按正向压降可判为 NPN 硅管。",
+      "reason": "发射结正偏、集电结反偏，且 $V_E-V_B=0.2\\,\\mathrm V$，符合教材中的 PNP 锗管近似。"
+    },
+    "figure": ""
+  },
+  {
+    "id": "2.9",
+    "categoryId": "ch02",
+    "title": "集电极与发射极双路输出",
+    "prompt": "电路如图 P2.9 所示。电容的容抗均可忽略。\n\n（1）画出简化的 $h$ 参数等效电路，计算 $A_{v1}=v_{o1}/v_i$、$A_{v2}=v_{o2}/v_i$、$R_{o1}$ 和 $R_{o2}$；\n\n（2）当 $R_C=R_E$ 时，两个输出电压 $v_{o1}$ 和 $v_{o2}$ 在振幅和相位上有何关系？",
+    "tags": [
+      "小信号模型",
+      "放大倍数",
+      "输出电阻"
+    ],
+    "sourcePage": "梁明理、孙尽尧等《电子线路》（第六版），第 92 页",
+    "check": "在 $R_C=R_E$ 时，输入有符号的 $v_{o1}/v_{o2}$。用 beta 表示 $\\beta$，并用括号标出分母。",
+    "expected": "-beta/(1+beta)",
+    "result": "$A_{v1}=-\\frac{\\beta R_C}{r_{be}+(1+\\beta)R_E}$，$A_{v2}=\\frac{(1+\\beta)R_E}{r_{be}+(1+\\beta)R_E}$。当 $R_C=R_E$ 时，两路反相，幅值比为 $\\frac{\\beta}{1+\\beta}$。 $R_{o1}\\simeq R_C$，$R_{o2}\\simeq R_E\\parallel\\frac{r_{be}+(R_s\\parallel R_{B1}\\parallel R_{B2})}{1+\\beta}$。",
+    "judgment": {
+      "correct": "$R_C=R_E$ 时两路反相，且有限 $\\beta$ 下集电极输出的幅值较小。",
+      "incorrect": "$R_C=R_E$ 时有 $v_{o1}=-v_{o2}$，对任意 $\\beta$ 都成立。",
+      "reason": "$i_c=\\beta i_b$，$i_e=(1+\\beta)i_b$。只有 $\\beta$ 很大时，等值电阻才给出近似相等的幅值。"
+    },
+    "figure": "figures/p2.9-original.png"
+  },
+  {
+    "id": "3.2",
+    "categoryId": "ch03",
+    "title": "反相加法器的电阻设计",
+    "prompt": "已知加法电路的运算关系 $v_o=-(5v_{11}+10v_{12}+0.2v_{13})$，且反馈电阻 $R_F=100\\,\\mathrm{k}\\Omega$，画出电路图，并计算电路中各电阻的值。",
+    "tags": [
+      "加法器",
+      "运算放大器"
+    ],
+    "sourcePage": "第 3 章课堂手写作业 3.2",
+    "check": "按 R1,R2,R3 顺序输入 kΩ 数值，用英文逗号分隔。",
+    "expected": "20,10,500",
+    "result": "$R_1=20\\,\\mathrm{k}\\Omega$，$R_2=10\\,\\mathrm{k}\\Omega$，$R_3=500\\,\\mathrm{k}\\Omega$。",
+    "judgment": {
+      "correct": "$R_1=20\\,\\mathrm{k}\\Omega$，$R_2=10\\,\\mathrm{k}\\Omega$，$R_3=500\\,\\mathrm{k}\\Omega$。",
+      "incorrect": "第三路系数最小，故第三路应取最小的输入电阻。",
+      "reason": "每路的系数绝对值等于 $R_F/R_i$，在反馈电阻固定时小系数对应大输入电阻。"
+    },
+    "figure": ""
+  },
+  {
+    "id": "3.3",
+    "categoryId": "ch03",
+    "title": "同相加法器的输入权重",
+    "prompt": "同相加法电路如图，试推导其输出电压与输入电压之间的函数关系式。",
+    "tags": [
+      "加法器",
+      "运算放大器"
+    ],
+    "sourcePage": "第 3 章课堂手写作业 3.3",
+    "check": "若 $R_1=R_2=R_3$，同相端电位为三路输入之和的几分之几？以 1/整数 作答。",
+    "expected": "1/3",
+    "result": "$v_o=(1+R_F/R)\\dfrac{v_{11}/R_1+v_{12}/R_2+v_{13}/R_3}{1/R_1+1/R_2+1/R_3}$。",
+    "judgment": {
+      "correct": "同相端电位是按电导加权的平均值。等值电阻时，权重均为 $1/3$。",
+      "incorrect": "当三只输入电阻相同时，两输入端电位都等于三路信号之和。",
+      "reason": "同相端电位是按电导加权的平均值。等值电阻时，权重均为 $1/3$。"
+    },
+    "figure": "figures/opamp-3.3.svg"
+  },
+  {
+    "id": "3.9",
+    "categoryId": "ch03",
+    "title": "三级运放的波形与工作区",
+    "prompt": "在图示电路中，设集成运放 $A_1$、$A_2$、$A_3$ 均为理想运放，稳压管正向导通电压可忽略。\n\n（1）$A_1$、$A_2$、$A_3$ 各组成什么应用电路？\n\n（2）若输入 $v_i=5\\sin\\omega t\\,\\mathrm V$，试分别绘出相应的 $v_{o1}$、$v_{o2}$ 和 $v_o$ 波形。\n\n（3）试简述 $A_1$、$A_2$ 和 $A_3$ 各工作在线性区还是非线性区？",
+    "tags": [
+      "比较器",
+      "跟随器",
+      "运算放大器"
+    ],
+    "sourcePage": "第 3 章课堂手写作业 3.9",
+    "check": "输入正半周内，输出 $v_o$ 为多少 V？只写数值。",
+    "expected": "6",
+    "result": "$v_{o1}=-5\\sin\\omega t\\,\\mathrm V$，非过零时 $v_{o2}=v_o=6\\,\\mathrm V\\cdot\\operatorname{sgn}(\\sin\\omega t)$。",
+    "judgment": {
+      "correct": "$v_{o1}=-5\\sin\\omega t\\,\\mathrm V$，非过零时 $v_{o2}=v_o=6\\,\\mathrm V\\cdot\\operatorname{sgn}(\\sin\\omega t)$。",
+      "incorrect": "正半周内 $v_o=-6\\,\\mathrm V$。",
+      "reason": "A1 先反相，A2 的反相比较输入再令极性反转。A3 跟随钳位后的节点电压。"
+    },
+    "figure": "figures/opamp-3.9.svg"
+  },
+  {
+    "id": "3.12",
+    "categoryId": "ch03",
+    "title": "两级反相运放的传递式",
+    "prompt": "反相串联减法电路如图，试推导 $v_o$ 与 $v_{12}$、$v_{11}$ 的关系式。",
+    "tags": [
+      "级联",
+      "运算放大器"
+    ],
+    "sourcePage": "第 3 章课堂手写作业 3.12",
+    "check": "按 $v_{11}$、$v_{12}$ 顺序填写系数符号。用英文逗号分隔，例如 -,+。",
+    "expected": "+,-",
+    "result": "$v_o=\\dfrac{R_{F1}R_{F2}}{R_1R_3}v_{11}-\\dfrac{R_{F2}}{R_2}v_{12}$。",
+    "judgment": {
+      "correct": "第一路经过两次反相，第二路只经过 A2 的一次反相。",
+      "incorrect": "$v_{11}$ 的输出系数为负，$v_{12}$ 的输出系数为正。",
+      "reason": "第一路经过两次反相，第二路只经过 A2 的一次反相。"
+    },
+    "figure": "figures/opamp-3.12.svg"
+  },
+  {
+    "id": "7.2",
+    "categoryId": "ch07",
+    "title": "十进制数转换为二进制数和十六进制数",
+    "prompt": "将下列十进制数转换为二进制数和十六进制数。\n\n（1）$(29)_{10}$；\n\n（2）$(219)_{10}$；\n\n（3）$(0.65)_{10}$；\n\n（4）$(17.84)_{10}$。",
+    "tags": [
+      "数制转换"
+    ],
+    "sourcePage": "梁明理、孙尽尧等《电子线路》（第六版），第 217 页",
+    "check": "依次输入（1）、（2）的十六进制结果，只写数码，用英文逗号分隔。",
+    "expected": "1D,DB",
+    "result": "（1）$(11101)_2=(1D)_{16}$。\n\n（2）$(11011011)_2=(DB)_{16}$。\n\n（3）$(0.10\\overline{1001})_2=(0.A\\overline{6})_{16}$。\n\n（4）$(10001.\\overline{11010111000010100011})_2=(11.\\overline{D70A3})_{16}$。",
+    "judgment": {
+      "correct": "指定结果为 `1D`。",
+      "incorrect": "指定结果为 `1C`。",
+      "reason": "$29=16+13$，余数 13 的数码是 D。"
+    },
+    "figure": ""
+  },
+  {
+    "id": "7.4",
+    "categoryId": "ch07",
+    "title": "根据反演规则求反函数",
+    "prompt": "根据反演规则，求出下列函数的反函数：\n\n（1）$Y=AB+\\bar CD$；\n\n（2）$Y=AB(\\bar BC+\\bar D)$；\n\n（3）$Y=(\\bar AB+\\bar BC+\\bar AC)C\\bar D$；\n\n（4）$Y=\\overline{\\bar A+B}+\\overline{B+\\bar C}+A\\bar C$；\n\n（5）$Y=\\overline{AB+BC}(A+B)$。",
+    "tags": [
+      "反演规则",
+      "布尔代数"
+    ],
+    "sourcePage": "梁明理、孙尽尧等《电子线路》（第六版），第 217–218 页",
+    "check": "第（1）小问，当 $ABCD=1100$ 时，输入 $\\bar Y$ 的 0 或 1。",
+    "expected": "0",
+    "result": "（1）$\\bar Y=(\\bar A+\\bar B)(C+\\bar D)$。\n\n（2）$\\bar Y=\\bar A+\\bar B+D$。\n\n（3）$\\bar Y=\\bar C+D+AB$。\n\n（4）$\\bar Y=(\\bar A+C)(B+\\bar C)$。\n\n（5）$\\bar Y=AB+BC+\\bar A\\bar B$。",
+    "judgment": {
+      "correct": "$\\bar Y=(\\bar A+\\bar B)(C+\\bar D)$。",
+      "incorrect": "$\\bar Y=\\overline{AB}+\\overline{\\bar C D}$。",
+      "reason": "和式整体求反时，两项的反之间应为与。"
+    },
+    "figure": ""
+  },
+  {
+    "id": "7.5",
+    "categoryId": "ch07",
+    "title": "用真值表证明分配律",
+    "prompt": "试用真值表证明分配律\n\n$$\nA+BC=(A+B)(A+C).\n$$",
+    "tags": [
+      "真值表",
+      "恒等式"
+    ],
+    "sourcePage": "梁明理、孙尽尧等《电子线路》（第六版），第 218 页",
+    "check": "取 $ABC$ 从 000 到 111，按顺序输入等式左侧的 8 位输出串。",
+    "expected": "00011111",
+    "result": "$A+BC$ 与 $(A+B)(A+C)$ 的输出序列均为 00011111。",
+    "judgment": {
+      "correct": "$A+BC$ 与 $(A+B)(A+C)$ 的输出序列均为 00011111。",
+      "incorrect": "左侧输出序列为 00001111。",
+      "reason": "首四行中，输入 011 时左侧也为 1，两侧结果相同。"
+    },
+    "figure": ""
+  },
+  {
+    "id": "7.7",
+    "categoryId": "ch07",
+    "title": "展开为最小项表达式",
+    "prompt": "将下列函数展开为最小项表达式：\n\n（1）$Y(A,B,C)=\\overline{\\bar AB+A\\bar C}$；\n\n（2）$Y(A,B,C,D)=\\overline{(A+B)(C\\oplus D)}$。",
+    "tags": [
+      "最小项",
+      "逻辑代数"
+    ],
+    "sourcePage": "梁明理、孙尽尧等《电子线路》（第六版），第 218 页",
+    "check": "第（1）小问的最小项编号，按升序输入，用英文逗号分隔。",
+    "expected": "0,1,5,7",
+    "result": "（1）$Y=\\sum m(0,1,5,7)$。\n\n（2）$Y=\\sum m(0,1,2,3,4,7,8,11,12,15)$。",
+    "judgment": {
+      "correct": "$Y=\\sum m(0,1,5,7)$。",
+      "incorrect": "$Y=\\sum m(0,1,4,5)$。",
+      "reason": "化成 $AC+\\bar A\\bar B$ 后，$AC$ 对应 5 和 7，$\\bar A\\bar B$ 对应 0 和 1。"
+    },
+    "figure": ""
+  },
+  {
+    "id": "8.2",
+    "categoryId": "ch08",
+    "title": "分析图 P8.2 的逻辑功能",
+    "prompt": "分析图 P8.2 电路的逻辑功能，写出 $Y_1$、$Y_2$ 的逻辑表达式，列出真值表，指出电路完成什么逻辑功能。",
+    "tags": [
+      "电路分析"
+    ],
+    "sourcePage": "梁明理、孙尽尧等《电子线路》（第六版），第 247 页",
+    "check": "取 $ABC$ 从 000 到 111，按顺序输入 $Y_1$ 的 8 位输出串。",
+    "expected": "01101001",
+    "result": "$Y_1=A\\oplus B\\oplus C$，$Y_2=AB+AC+BC$。两路分别给出一位全加器的和与进位。",
+    "judgment": {
+      "correct": "以本题指定条件验算，关键结果为 `01101001`。",
+      "incorrect": "$Y_1=A+B+C$。",
+      "reason": "恰有一个输入为 1 或三个输入全为 1 时，和位才为 1。具有两个 1 时只产生进位。"
+    },
+    "figure": "figures/p8.2-original.png"
+  },
+  {
+    "id": "8.6",
+    "categoryId": "ch08",
+    "title": "比较两个两位无符号数",
+    "prompt": "两个 2 位二进制数 $x=A_2A_1$ 和 $y=B_2B_1$，试设计一个能判断出 $x>y$ 的逻辑电路。",
+    "tags": [
+      "逻辑设计"
+    ],
+    "sourcePage": "梁明理、孙尽尧等《电子线路》（第六版），第 247 页",
+    "check": "$x=2,y=1$ 时，输入比较电路 $G$ 的 0 或 1。",
+    "expected": "1",
+    "result": "$G=A_2\\bar B_2+(A_2\\odot B_2)A_1\\bar B_1$，其中 $\\odot$ 表示同或。",
+    "judgment": {
+      "correct": "当 $x=2,y=1$ 时，$G=1$。",
+      "incorrect": "低位 $A_1<B_1$，所以此时 $G=0$。",
+      "reason": "高位 $A_2=1>B_2=0$ 已决定 $x>y$。"
+    },
+    "figure": ""
+  },
+  {
+    "id": "8.13",
+    "categoryId": "ch08",
+    "title": "用 8 选 1 数据选择器实现逻辑（a）",
+    "prompt": "用 8 选 1 数据选择器产生逻辑函数：\n\n(a) $L=\\bar B\\bar C+\\bar A C$。",
+    "tags": [
+      "数据选择器"
+    ],
+    "sourcePage": "梁明理、孙尽尧等《电子线路》（第六版），第 248 页，课堂板书指定（a）",
+    "check": "按 $D_0$ 至 $D_7$ 输入 8 位二进制字符串。",
+    "expected": "11011000",
+    "result": "$D_0$ 到 $D_7$ 依次接 $1,1,0,1,1,0,0,0$。",
+    "judgment": {
+      "correct": "以本题指定条件验算，关键结果为 `11011000`。",
+      "incorrect": "数据端从 $D_0$ 到 $D_7$ 按二进制输入逆序填写。",
+      "reason": "输入选择码 000 选择 $D_0$，111 选择 $D_7$，所以要把真值表按升序映射到数据端。"
+    },
+    "figure": ""
+  },
+  {
+    "id": "8.16",
+    "categoryId": "ch08",
+    "title": "用 74138 和与非门实现一位全加器",
+    "prompt": "用 3 线/8 线译码器 74138 和与非门构成一位全加器。",
+    "tags": [
+      "译码器"
+    ],
+    "sourcePage": "课堂板书第 8.16 题，沿用教材第 248 页器件要求",
+    "check": "按 A、B、C 编码，输入进位为 1 的最小项编号，升序，用英文逗号分隔。",
+    "expected": "3,5,6,7",
+    "result": "和位 $S=\\sum m(1,2,4,7)$，进位 $C_o=\\sum m(3,5,6,7)$。两组低有效译码输出各接一个四输入与非门。",
+    "judgment": {
+      "correct": "$C_o=\\sum m(3,5,6,7)$。",
+      "incorrect": "可把选中的低有效端直接接到或门。",
+      "reason": "地址被选中时该线为 0。各组送入与非门时，只要任一指定地址被选中，就得到所需的 1。"
+    },
+    "figure": ""
+  },
+  {
+    "id": "8-extra",
+    "categoryId": "ch08",
+    "title": "主裁判表决",
+    "prompt": "试设计一个电路完成以下功能：有一个主裁判三个副裁判，当三个裁判同意，或主裁判和一个副裁判同意情况下成绩有效；否则成绩无效。",
+    "tags": [
+      "课堂扩展"
+    ],
+    "sourcePage": "第 8 章手写课堂单附题",
+    "check": "输入 $ABCD=1100$ 时的输出 0 或 1。",
+    "expected": "1",
+    "result": "$Y=A(B+C+D)+BCD$。",
+    "judgment": {
+      "correct": "以本题指定条件验算，关键结果为 `1`。",
+      "incorrect": "至少三人同意才通过。",
+      "reason": "主裁判同意且恰有一位副裁判同意也通过。教材四人同权表决的通过条件与本题分开。"
+    },
+    "figure": ""
+  }
+]
