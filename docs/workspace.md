@@ -17,7 +17,7 @@
 ## 修改题库
 
 1. 在 `sources/questions.json` 维护原题、可选题图、速刷检查点、易错辨析和引用出处。
-2. 在 `sources/grading/<题号>.md` 维护答题卡式标准答案，在 `sources/solutions/<题号>.md` 维护详细推导和阅卷要点。图放在 `public/figures/`，正文引用使用相对路径。
+2. 在 `sources/grading/<题号>.md` 维护答题卡式标准答案，在 `sources/homework/<题号>.md` 维护课程作业写法，在 `sources/solutions/<题号>.md` 维护详细推导和阅卷要点。图放在 `public/figures/`，正文引用使用相对路径。
 3. 运行 `npm run bank`、`npm run lint`、`npm test`、`npm run build`，将源文件与生成的 `src/data/bank.json` 同步提交。
 4. GitHub Actions 构建并发布 `main` 到项目子路径 `/CircuitDrill/`。
 

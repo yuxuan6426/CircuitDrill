@@ -159,10 +159,23 @@ function Reference({
           </div>
         </details>
       )}
+      {variant.homework && (
+        <details
+          name={answerGroup}
+          className="answer-option"
+          open={reveal && !variant.grading}
+        >
+          <summary>课程作业版</summary>
+          <div className="solution homework-answer">
+            <MathText text={variant.homework} />
+            {!variant.grading && check}
+          </div>
+        </details>
+      )}
       <details
         name={answerGroup}
         className="answer-option explanation"
-        open={reveal && !variant.grading}
+        open={reveal && !variant.grading && !variant.homework}
       >
         <summary>详细解析</summary>
         <div className="solution">

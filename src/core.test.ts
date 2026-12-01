@@ -58,6 +58,9 @@ describe("electronic circuits training", () => {
     for (const q of bank.questions) {
       const variant = answer(q, "primary");
       expect(variant.grading, q.id).toBeTruthy();
+      expect(variant.homework, q.id).toBeTruthy();
+      expect(variant.homework, q.id).not.toBe(variant.grading);
+      expect(variant.homework, q.id).not.toBe(variant.solution);
       expect(variant.grading!.length, q.id).toBeLessThan(
         variant.solution.length,
       );
@@ -70,6 +73,7 @@ describe("electronic circuits training", () => {
         q.judgment.reason,
         variant.solution,
         variant.grading,
+        variant.homework,
       ].join("\n");
       for (const formula of body.matchAll(
         /\$\$([\s\S]*?)\$\$|\$([^$\n]+)\$/g,
@@ -116,39 +120,43 @@ describe("electronic circuits training", () => {
     expect(wrong.progress["1.8:common"].due).toBe("2026-11-10");
   });
 
-  it("upgrades version one coursework without resetting progress or an unfinished draft", () => {
-    const legacy = initial();
-    legacy.bank = {
-      ...bank,
-      bankVersion: 1,
-      questions: bank.questions.map((q) => ({
-        ...q,
-        variants: q.variants.map(({ id, solution, revision }) => ({
-          id,
-          solution,
-          revision,
+  it.each([1, 2])(
+    "upgrades bank version %i while preserving progress and a draft",
+    (version) => {
+      const legacy = initial();
+      legacy.bank = {
+        ...bank,
+        bankVersion: version,
+        questions: bank.questions.map((q) => ({
+          ...q,
+          variants: q.variants.map(({ id, solution, grading, revision }) => ({
+            id,
+            solution,
+            ...(version === 2 ? { grading } : {}),
+            revision,
+          })),
         })),
-      })),
-    };
-    const practiced = rate(start(legacy, config, "1.8"), "wrong");
-    const started = start(practiced, config, "8.16");
-    const saved = {
-      ...started,
-      session: { ...started.session!, draft: "3,5" },
-    };
-    const restored = importData(JSON.stringify(saved));
-    expect(restored.type).toBe("backup");
-    expect(restored.data).toEqual({ ...saved, bank });
+      };
+      const practiced = rate(start(legacy, config, "1.8"), "wrong");
+      const started = start(practiced, config, "8.16");
+      const saved = {
+        ...started,
+        session: { ...started.session!, draft: "3,5" },
+      };
+      const restored = importData(JSON.stringify(saved));
+      expect(restored.type).toBe("backup");
+      expect(restored.data).toEqual({ ...saved, bank });
 
-    const custom = {
-      ...legacy.bank,
-      questions: legacy.bank.questions.slice(0, 1),
-    };
-    expect(importData(JSON.stringify(custom))).toEqual({
-      type: "bank",
-      data: custom,
-    });
-  });
+      const custom = {
+        ...legacy.bank,
+        questions: legacy.bank.questions.slice(0, 1),
+      };
+      expect(importData(JSON.stringify(custom))).toEqual({
+        type: "bank",
+        data: custom,
+      });
+    },
+  );
 
   it("preserves unfinished drafts and rejects unrelated backups", () => {
     const started = start(initial(), config, "8.16");

@@ -920,19 +920,18 @@ footer {
   margin-top: 0;
   padding: 0 2px 12px;
 }
-.grading-answer {
+:is(.grading-answer, .homework-answer) {
   color: var(--ink);
 }
-.grading-answer p,
-.grading-answer .katex-display {
+:is(.grading-answer, .homework-answer) p,
+:is(.grading-answer, .homework-answer) .katex-display {
   margin-block: 0.65rem;
 }
 @media (max-width: 600px) {
-  .grading-answer .katex-display > .katex {
+  :is(.grading-answer, .homework-answer) .katex-display > .katex {
     font-size: 1.08em;
   }
-  .grading-answer .table-scroll th,
-  .grading-answer .table-scroll td {
+  :is(.grading-answer, .homework-answer) .table-scroll :is(th, td) {
     padding-inline: 7px;
   }
 }

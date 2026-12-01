@@ -21,12 +21,13 @@ const questions = await Promise.all(
       throw Error("题号无效：" + id);
     const category = categories.find(({ id }) => id === categoryId);
     if (!category || !sourcePage) throw Error("缺少题源：" + id);
-    const [solution, grading] = await Promise.all(
-      ["solutions", "grading"].map(async (kind) =>
+    const [solution, grading, homework] = await Promise.all(
+      ["solutions", "grading", "homework"].map(async (kind) =>
         (await read(`sources/${kind}/${id}.md`)).trim(),
       ),
     );
     if (!grading) throw Error(id + " 缺少标准阅卷答案");
+    if (!homework) throw Error(id + " 缺少课程作业版");
     for (const heading of ["依据", "推导", "结果", "阅卷要点"]) {
       if (!solution.includes("### " + heading + "\n"))
         throw Error(id + " 缺少 " + heading);
@@ -36,6 +37,7 @@ const questions = await Promise.all(
         [
           solution,
           grading,
+          homework,
           fields.prompt,
           fields.result,
           fields.judgment.correct,
@@ -47,7 +49,7 @@ const questions = await Promise.all(
       throw Error(id + " 的矢量书写需要使用上标箭头");
     }
     const paths = [
-      ...[fields.prompt, solution, grading]
+      ...[fields.prompt, solution, grading, homework]
         .join("\n")
         .matchAll(/!\[[^\]]*\]\(([^)\s]+)\)/g),
     ].map((m) => m[1]);
@@ -79,13 +81,14 @@ const questions = await Promise.all(
           revision: 1,
           solution: solution.replaceAll("../../public/figures/", "./figures/"),
           grading: grading.replaceAll("../../public/figures/", "./figures/"),
+          homework: homework.replaceAll("../../public/figures/", "./figures/"),
         },
       ],
     };
   }),
 );
 const bank = {
-  bankVersion: 2,
+  bankVersion: 3,
   categories,
   rules: (await read("sources/rules.md")).trim(),
   questions,

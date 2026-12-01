@@ -14,7 +14,7 @@ A reference answer and practice site for electronic circuits coursework.
 
 The site contains **17 numbered exercises and one supplemental problem**.
 
-Search by exercise number. Open the marking answer for concise steps and figures, or the detailed explanation for derivations, truth tables, and common mistakes. The training modes cover key-result checks, written practice, and common misconceptions. Progress is stored in the current browser. Use Settings to export or restore a JSON backup.
+Search by exercise number. Open the marking answer for exam-length steps, the homework version for a self-contained solution, or the detailed explanation for fuller derivations and common mistakes. The training modes cover key-result checks, written practice, and common misconceptions. Progress is stored in the current browser. Use Settings to export or restore a JSON backup.
 
 ![CircuitDrill desktop overview](docs/assets/overview.png)
 
