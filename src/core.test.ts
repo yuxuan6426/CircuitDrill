@@ -24,7 +24,7 @@ const config: Config = {
 };
 
 describe("electronic circuits training", () => {
-  it("loads only the assigned exercise IDs in five chapters", () => {
+  it("loads only the assigned exercise IDs in six chapters", () => {
     expect(bank.questions.map((q) => q.id)).toEqual([
       "1.5",
       "1.8",
@@ -44,14 +44,17 @@ describe("electronic circuits training", () => {
       "8.13",
       "8.16",
       "8-extra",
+      "9.2",
+      "9.5",
+      "9.6",
     ]);
-    expect(bank.categories).toHaveLength(5);
+    expect(bank.categories).toHaveLength(6);
     expect(
       bank.categories.map(
         (category) =>
           bank.questions.filter((q) => q.categoryId === category.id).length,
       ),
-    ).toEqual([4, 1, 4, 4, 5]);
+    ).toEqual([4, 1, 4, 4, 5, 3]);
   });
 
   it("renders all authored formulas", () => {
@@ -120,22 +123,28 @@ describe("electronic circuits training", () => {
     expect(wrong.progress["1.8:common"].due).toBe("2026-11-10");
   });
 
-  it.each([1, 2])(
+  it.each([1, 2, 3])(
     "upgrades bank version %i while preserving progress and a draft",
     (version) => {
       const legacy = initial();
       legacy.bank = {
         ...bank,
         bankVersion: version,
-        questions: bank.questions.map((q) => ({
-          ...q,
-          variants: q.variants.map(({ id, solution, grading, revision }) => ({
-            id,
-            solution,
-            ...(version === 2 ? { grading } : {}),
-            revision,
+        categories: bank.categories.filter(({ id }) => id !== "ch09"),
+        questions: bank.questions
+          .filter((q) => q.categoryId !== "ch09")
+          .map((q) => ({
+            ...q,
+            variants: q.variants.map(
+              ({ id, solution, grading, homework, revision }) => ({
+                id,
+                solution,
+                ...(version >= 2 ? { grading } : {}),
+                ...(version >= 3 ? { homework } : {}),
+                revision,
+              }),
+            ),
           })),
-        })),
       };
       const practiced = rate(start(legacy, config, "1.8"), "wrong");
       const started = start(practiced, config, "8.16");
@@ -146,6 +155,11 @@ describe("electronic circuits training", () => {
       const restored = importData(JSON.stringify(saved));
       expect(restored.type).toBe("backup");
       expect(restored.data).toEqual({ ...saved, bank });
+      expect(
+        eligible({ ...saved, bank }, { ...config, category: "ch09" }).map(
+          (q) => q.id,
+        ),
+      ).toEqual(["9.2", "9.5", "9.6"]);
 
       const custom = {
         ...legacy.bank,

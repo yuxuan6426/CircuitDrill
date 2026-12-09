@@ -162,10 +162,15 @@ export const initial = (): State => ({
 });
 export const STORAGE = "circuitdrill.v1";
 export function restoreState(saved: State): State {
+  // Bundled versions 1–3 predate the Chapter 9 exercises.
+  const bundledQuestions =
+    saved.bank.bankVersion <= 3
+      ? bank.questions.filter((q) => q.categoryId !== "ch09")
+      : bank.questions;
   const bundled =
-    saved.bank.questions.length === bank.questions.length &&
+    saved.bank.questions.length === bundledQuestions.length &&
     saved.bank.questions.every((q) =>
-      bank.questions.some(
+      bundledQuestions.some(
         (fresh) =>
           fresh.id === q.id && fresh.source.identity === q.source.identity,
       ),

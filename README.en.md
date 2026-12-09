@@ -11,8 +11,9 @@ A reference answer and practice site for electronic circuits coursework.
 | 3 · Operational amplifiers | 3.2, 3.3, 3.9, 3.12 |
 | 7 · Digital circuits | 7.2, 7.4, 7.5, 7.7 |
 | 8 · Combinational logic | 8.2, 8.6, 8.13(a), 8.16, supplemental referee voting circuit |
+| 9 · Sequential logic | 9.2, 9.5, 9.6 |
 
-The site contains **17 numbered exercises and one supplemental problem**.
+The site contains **20 numbered exercises and one supplemental problem**.
 
 Search by exercise number. Open the marking answer for exam-length steps, the homework version for a self-contained solution, or the detailed explanation for fuller derivations and common mistakes. The training modes cover key-result checks, written practice, and common misconceptions. Progress is stored in the current browser. Use Settings to export or restore a JSON backup.
 

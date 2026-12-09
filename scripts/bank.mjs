@@ -10,6 +10,7 @@ const categories = [
   { id: "ch03", name: "第 3 章 · 集成运算放大电路" },
   { id: "ch07", name: "第 7 章 · 数字电路基础" },
   { id: "ch08", name: "第 8 章 · 组合逻辑电路" },
+  { id: "ch09", name: "第 9 章 · 时序逻辑电路" },
 ];
 const rows = JSON.parse(await read("sources/questions.json"));
 if (!rows.length || new Set(rows.map((row) => row.id)).size !== rows.length) {
@@ -88,7 +89,7 @@ const questions = await Promise.all(
   }),
 );
 const bank = {
-  bankVersion: 3,
+  bankVersion: 4,
   categories,
   rules: (await read("sources/rules.md")).trim(),
   questions,
