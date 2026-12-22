@@ -30,6 +30,8 @@ node cli.mjs show 8.16 grading
 
 [命令与预期结果](agent.json) · [无答案目录](public/questions.json) · [短索引](llms.txt) · [完整检索指南](llms-full.txt) · [可复用任务](skills/circuitdrill/SKILL.md)
 
+同时打开多个标签页时，旧标签页会在保存前检查本地记录。看到冲突提示，请先导出本页数据，再刷新读取较新的记录。
+
 ## 课程范围
 
 6 个章节，共 20 道编号习题和 1 道单附题。单附题用 `8-extra` 检索。

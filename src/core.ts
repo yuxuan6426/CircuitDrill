@@ -180,17 +180,19 @@ export function restoreState(saved: State): State {
     : saved;
 }
 export function load() {
+  let raw: string | null | undefined;
   try {
-    const raw = localStorage.getItem(STORAGE);
-    const saved = raw ? stateSchema.parse(JSON.parse(raw)) : initial();
-    return {
-      state: restoreState(saved),
-      error: "",
-    };
+    raw = localStorage.getItem(STORAGE);
+    const saved = raw !== null ? stateSchema.parse(JSON.parse(raw)) : initial();
+    return { raw, state: restoreState(saved), error: "" };
   } catch {
     return {
+      raw,
       state: initial(),
-      error: "本地数据读取失败。原数据仍保留，请先导出损坏数据或恢复备份。",
+      error:
+        raw === undefined
+          ? "无法访问本地存储，请先导出当前数据并检查浏览器设置。"
+          : "本地数据读取失败。原数据仍保留，请先导出损坏数据或恢复备份。",
     };
   }
 }

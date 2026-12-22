@@ -33,7 +33,6 @@ import {
   importData,
   replaceBank,
   initial,
-  STORAGE,
   compare,
   submitAnswer,
   correctionHint,
@@ -219,7 +218,7 @@ const defaults: Config = {
   length: 10,
 };
 function App() {
-  const { state: s, update, error } = useStore();
+  const { state: s, update, error, damagedRaw, clearDamaged } = useStore();
   const [requested] = useState(() =>
     new URL(location.href).searchParams.get("q"),
   );
@@ -1084,7 +1083,9 @@ function App() {
                           true,
                         );
                         setPending(null);
-                        setMessage("导入完成。");
+                        setMessage(
+                          "已读入本页，请确认没有保存警告再关闭页面。",
+                        );
                       }}
                     >
                       确认导入
@@ -1109,14 +1110,11 @@ function App() {
               >
                 重置练习数据
               </button>
-              {error && (
+              {damagedRaw !== null && (
                 <div className="actions">
                   <button
                     onClick={() =>
-                      download(
-                        "circuitdrill-original-storage.json",
-                        localStorage.getItem(STORAGE) || "",
-                      )
+                      download("circuitdrill-original-storage.json", damagedRaw)
                     }
                   >
                     导出原存储内容
@@ -1128,8 +1126,7 @@ function App() {
                           "请先导出原始数据。确认清除损坏存储并重新加载？",
                         )
                       ) {
-                        localStorage.removeItem(STORAGE);
-                        location.reload();
+                        clearDamaged();
                       }
                     }}
                   >

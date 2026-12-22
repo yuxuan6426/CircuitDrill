@@ -30,6 +30,8 @@ The first two commands locate the exercise and retrieve its prompt. The third re
 
 [Command examples](agent.json) · [Answer-free index](public/questions.json) · [Short guide](llms.txt) · [Complete retrieval guide](llms-full.txt) · [Reusable task](skills/circuitdrill/SKILL.md)
 
+When another tab has saved a newer draft, export the unsaved data from the older tab before refreshing it. This keeps both versions available.
+
 ## Course coverage
 
 Six chapters contain 20 numbered exercises and one supplemental problem. Use `8-extra` for the referee voting circuit.
