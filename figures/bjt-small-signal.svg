@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 260" role="img">
+  <title>简化 h 参数交流等效电路</title>
+  <rect width="560" height="260" fill="white"/>
+  <g fill="none" stroke="#202020" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round">
+    <circle cx="46" cy="153" r="21" fill="white"/>
+    <polyline points="33,153 35.6,150.06 38.2,148.24 40.8,148.24 43.4,150.06 46,153 48.6,155.94 51.2,157.76 53.8,157.76 56.4,155.94 59,153"/>
+    <polyline points="46,132 46,78 77,78"/>
+    <rect x="77" y="72" width="49" height="12"/>
+    <polyline points="126,78 242,78"/>
+    <circle cx="146" cy="78" r="3" fill="#202020"/>
+    <polyline points="158,78 158,130"/>
+    <rect x="152" y="130" width="12" height="44"/>
+    <polyline points="158,174 158,218"/>
+    <polyline points="149,218 167,218"/>
+    <polyline points="152,222 164,222"/>
+    <polyline points="155,226 161,226"/>
+    <circle cx="158" cy="78" r="3" fill="#202020"/>
+    <polyline points="207,78 207,130"/>
+    <rect x="201" y="130" width="12" height="44"/>
+    <polyline points="207,174 207,218"/>
+    <polyline points="198,218 216,218"/>
+    <polyline points="201,222 213,222"/>
+    <polyline points="204,226 210,226"/>
+    <circle cx="207" cy="78" r="3" fill="#202020"/>
+    <rect x="242" y="72" width="56" height="12"/>
+    <polyline points="298,78 317,78 317,155 414,155 505,155"/>
+    <polyline points="233,107 267,107"/>
+    <polyline points="260,103 267,107 260,111"/>
+    <circle cx="508" cy="155" r="3" fill="white"/>
+    <polyline points="414,29 414,42"/>
+    <polyline points="405,29 423,29"/>
+    <polyline points="408,25 420,25"/>
+    <polyline points="411,21 417,21"/>
+    <rect x="408" y="42" width="12" height="29"/>
+    <polyline points="414,71 414,92 505,92"/>
+    <circle cx="508" cy="92" r="3" fill="white"/>
+    <polyline points="414,92 414,101 431,120 414,139 397,120 414,101"/>
+    <polyline points="414,111 414,130"/>
+    <polyline points="410,123 414,130 418,123"/>
+    <polyline points="414,139 414,184"/>
+    <rect x="408" y="184" width="12" height="35"/>
+    <polyline points="414,219 414,236"/>
+    <polyline points="405,236 423,236"/>
+    <polyline points="408,240 420,240"/>
+    <polyline points="411,244 417,244"/>
+    <circle cx="414" cy="92" r="3" fill="#202020"/>
+    <circle cx="414" cy="155" r="3" fill="#202020"/>
+    <polyline points="46,174 46,218"/>
+    <polyline points="37,218 55,218"/>
+    <polyline points="40,222 52,222"/>
+    <polyline points="43,226 49,226"/>
+  </g>
+  <g fill="#202020" font-family="Times New Roman, SimSun, serif">
+    <text x="12" y="159" text-anchor="start" font-size="17" font-style="italic">v<tspan baseline-shift="sub" font-size="70%">s</tspan></text>
+    <text x="103" y="67" text-anchor="middle" font-size="17" font-style="italic">R<tspan baseline-shift="sub" font-size="70%">s</tspan></text>
+    <text x="140" y="64" text-anchor="start" font-size="17" font-style="italic">v<tspan baseline-shift="sub" font-size="70%">i</tspan></text>
+    <text x="167" y="157" text-anchor="start" font-size="17" font-style="italic">R<tspan baseline-shift="sub" font-size="70%">B1</tspan></text>
+    <text x="216" y="157" text-anchor="start" font-size="17" font-style="italic">R<tspan baseline-shift="sub" font-size="70%">B2</tspan></text>
+    <text x="269" y="66" text-anchor="middle" font-size="17" font-style="italic">r<tspan baseline-shift="sub" font-size="70%">be</tspan></text>
+    <text x="230" y="101" text-anchor="start" font-size="17" font-style="italic">i<tspan baseline-shift="sub" font-size="70%">b</tspan></text>
+    <text x="522" y="159" text-anchor="start" font-size="17" font-style="italic">v<tspan baseline-shift="sub" font-size="70%">o2</tspan></text>
+    <text x="428" y="59" text-anchor="start" font-size="17" font-style="italic">R<tspan baseline-shift="sub" font-size="70%">C</tspan></text>
+    <text x="522" y="96" text-anchor="start" font-size="17" font-style="italic">v<tspan baseline-shift="sub" font-size="70%">o1</tspan></text>
+    <text x="440" y="125" text-anchor="start" font-size="17" font-style="italic">βi<tspan baseline-shift="sub" font-size="70%">b</tspan></text>
+    <text x="427" y="208" text-anchor="start" font-size="17" font-style="italic">R<tspan baseline-shift="sub" font-size="70%">E</tspan></text>
+  </g>
+</svg>

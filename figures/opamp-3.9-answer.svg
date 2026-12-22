@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 568 427" role="img">
+  <title>第 3.9 题三路输出波形</title>
+  <rect width="568" height="427" fill="white"/>
+  <g fill="none" stroke="#202020" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round">
+    <polyline points="62,70 62,76"/>
+    <polyline points="286,70 286,76"/>
+    <polyline points="510,70 510,76"/>
+    <polyline points="49,73 535,73"/>
+    <polyline points="528,69 535,73 528,77"/>
+    <polyline points="62,136 62,11"/>
+    <polyline points="58,18 62,11 66,18"/>
+    <polyline points="62,115 510,115" stroke-dasharray="4 5"/>
+    <polyline points="62,31 510,31" stroke-dasharray="4 5"/>
+    <polyline points="62,73 65.73,75.2 69.47,77.39 73.2,79.57 76.93,81.73 80.67,83.87 84.4,85.98 88.13,88.05 91.87,90.08 95.6,92.07 99.33,94 103.07,95.87 106.8,97.69 110.53,99.43 114.27,101.1 118,102.7 121.73,104.21 125.47,105.64 129.2,106.98 132.93,108.22 136.67,109.37 140.4,110.42 144.13,111.37 147.87,112.21 151.6,112.94 155.33,113.57 159.07,114.08 162.8,114.48 166.53,114.77 170.27,114.94 174,115 177.73,114.94 181.47,114.77 185.2,114.48 188.93,114.08 192.67,113.57 196.4,112.94 200.13,112.21 203.87,111.37 207.6,110.42 211.33,109.37 215.07,108.22 218.8,106.98 222.53,105.64 226.27,104.21 230,102.7 233.73,101.1 237.47,99.43 241.2,97.69 244.93,95.87 248.67,94 252.4,92.07 256.13,90.08 259.87,88.05 263.6,85.98 267.33,83.87 271.07,81.73 274.8,79.57 278.53,77.39 282.27,75.2 286,73 289.73,70.8 293.47,68.61 297.2,66.43 300.93,64.27 304.67,62.13 308.4,60.02 312.13,57.95 315.87,55.92 319.6,53.93 323.33,52 327.07,50.13 330.8,48.31 334.53,46.57 338.27,44.9 342,43.3 345.73,41.79 349.47,40.36 353.2,39.02 356.93,37.78 360.67,36.63 364.4,35.58 368.13,34.63 371.87,33.79 375.6,33.06 379.33,32.43 383.07,31.92 386.8,31.52 390.53,31.23 394.27,31.06 398,31 401.73,31.06 405.47,31.23 409.2,31.52 412.93,31.92 416.67,32.43 420.4,33.06 424.13,33.79 427.87,34.63 431.6,35.58 435.33,36.63 439.07,37.78 442.8,39.02 446.53,40.36 450.27,41.79 454,43.3 457.73,44.9 461.47,46.57 465.2,48.31 468.93,50.13 472.67,52 476.4,53.93 480.13,55.92 483.87,57.95 487.6,60.02 491.33,62.13 495.07,64.27 498.8,66.43 502.53,68.61 506.27,70.8 510,73" stroke-width="2.2"/>
+    <polyline points="62,208 62,214"/>
+    <polyline points="286,208 286,214"/>
+    <polyline points="510,208 510,214"/>
+    <polyline points="49,211 535,211"/>
+    <polyline points="528,207 535,211 528,215"/>
+    <polyline points="62,274 62,149"/>
+    <polyline points="58,156 62,149 66,156"/>
+    <polyline points="62,253 510,253" stroke-dasharray="4 5"/>
+    <polyline points="62,169 510,169" stroke-dasharray="4 5"/>
+    <polyline points="62,169 286,169 286,253 510,253" stroke-width="2.2"/>
+    <polyline points="62,346 62,352"/>
+    <polyline points="286,346 286,352"/>
+    <polyline points="510,346 510,352"/>
+    <polyline points="49,349 535,349"/>
+    <polyline points="528,345 535,349 528,353"/>
+    <polyline points="62,412 62,287"/>
+    <polyline points="58,294 62,287 66,294"/>
+    <polyline points="62,391 510,391" stroke-dasharray="4 5"/>
+    <polyline points="62,307 510,307" stroke-dasharray="4 5"/>
+    <polyline points="62,307 286,307 286,391 510,391" stroke-width="2.2"/>
+  </g>
+  <g fill="#202020" font-family="Times New Roman, SimSun, serif">
+    <text x="69" y="20" text-anchor="start" font-size="17" font-style="italic">v<tspan baseline-shift="sub" font-size="70%">o1</tspan></text>
+    <text x="56" y="93" text-anchor="middle" font-size="17">0</text>
+    <text x="286" y="93" text-anchor="middle" font-size="17">π</text>
+    <text x="510" y="93" text-anchor="middle" font-size="17">2π</text>
+    <text x="560" y="78" text-anchor="end" font-size="17" font-style="italic">ωt</text>
+    <text x="53" y="119" text-anchor="end" font-size="15">−5 V</text>
+    <text x="53" y="35" text-anchor="end" font-size="15">+5 V</text>
+    <text x="69" y="158" text-anchor="start" font-size="17" font-style="italic">v<tspan baseline-shift="sub" font-size="70%">o2</tspan></text>
+    <text x="56" y="231" text-anchor="middle" font-size="17">0</text>
+    <text x="298" y="231" text-anchor="middle" font-size="17">π</text>
+    <text x="510" y="231" text-anchor="middle" font-size="17">2π</text>
+    <text x="560" y="216" text-anchor="end" font-size="17" font-style="italic">ωt</text>
+    <text x="53" y="257" text-anchor="end" font-size="15">−6 V</text>
+    <text x="53" y="173" text-anchor="end" font-size="15">+6 V</text>
+    <text x="69" y="296" text-anchor="start" font-size="17" font-style="italic">v<tspan baseline-shift="sub" font-size="70%">o</tspan></text>
+    <text x="56" y="369" text-anchor="middle" font-size="17">0</text>
+    <text x="298" y="369" text-anchor="middle" font-size="17">π</text>
+    <text x="510" y="369" text-anchor="middle" font-size="17">2π</text>
+    <text x="560" y="354" text-anchor="end" font-size="17" font-style="italic">ωt</text>
+    <text x="53" y="395" text-anchor="end" font-size="15">−6 V</text>
+    <text x="53" y="311" text-anchor="end" font-size="15">+6 V</text>
+  </g>
+</svg>

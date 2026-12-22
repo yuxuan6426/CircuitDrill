@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 539 277" role="img">
+  <title>主裁判制表决的全与非门实现</title>
+  <rect width="539" height="277" fill="white"/>
+  <g fill="none" stroke="#202020" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round">
+    <polyline points="44,28 89,28"/>
+    <polyline points="44,48 89,48"/>
+    <rect x="89" y="15" width="45" height="46"/>
+    <circle cx="138" cy="38.0" r="4" fill="white"/>
+    <polyline points="142,38 300,38 300,108 370,108"/>
+    <polyline points="44,90 89,90"/>
+    <polyline points="44,110 89,110"/>
+    <rect x="89" y="77" width="45" height="46"/>
+    <circle cx="138" cy="100.0" r="4" fill="white"/>
+    <polyline points="142,100 260,100 260,127 370,127"/>
+    <polyline points="44,152 89,152"/>
+    <polyline points="44,172 89,172"/>
+    <rect x="89" y="139" width="45" height="46"/>
+    <circle cx="138" cy="162.0" r="4" fill="white"/>
+    <polyline points="142,162 260,162 260,146 370,146"/>
+    <polyline points="44,210 89,210"/>
+    <polyline points="44,224 89,224"/>
+    <polyline points="44,238 89,238"/>
+    <rect x="89" y="201" width="45" height="46"/>
+    <circle cx="138" cy="224.0" r="4" fill="white"/>
+    <polyline points="142,224 300,224 300,165 370,165"/>
+    <rect x="370" y="95" width="54" height="82"/>
+    <circle cx="428" cy="136.0" r="4" fill="white"/>
+    <polyline points="432,136 486,136"/>
+  </g>
+  <g fill="#202020" font-family="Times New Roman, SimSun, serif">
+    <text x="21" y="33" text-anchor="start" font-size="17" font-style="italic">A</text>
+    <text x="21" y="53" text-anchor="start" font-size="17" font-style="italic">B</text>
+    <text x="111.5" y="43.0" text-anchor="middle" font-size="17">&amp;</text>
+    <text x="21" y="95" text-anchor="start" font-size="17" font-style="italic">A</text>
+    <text x="21" y="115" text-anchor="start" font-size="17" font-style="italic">C</text>
+    <text x="111.5" y="105.0" text-anchor="middle" font-size="17">&amp;</text>
+    <text x="21" y="157" text-anchor="start" font-size="17" font-style="italic">A</text>
+    <text x="21" y="177" text-anchor="start" font-size="17" font-style="italic">D</text>
+    <text x="111.5" y="167.0" text-anchor="middle" font-size="17">&amp;</text>
+    <text x="21" y="215" text-anchor="start" font-size="17" font-style="italic">B</text>
+    <text x="21" y="229" text-anchor="start" font-size="17" font-style="italic">C</text>
+    <text x="21" y="243" text-anchor="start" font-size="17" font-style="italic">D</text>
+    <text x="111.5" y="229.0" text-anchor="middle" font-size="17">&amp;</text>
+    <text x="397.0" y="141.0" text-anchor="middle" font-size="17">&amp;</text>
+    <text x="498" y="141" text-anchor="start" font-size="17" font-style="italic">Y</text>
+  </g>
+</svg>

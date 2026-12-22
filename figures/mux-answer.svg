@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 446 293" role="img">
+  <title>8 选 1 数据选择器的接线</title>
+  <rect width="446" height="293" fill="white"/>
+  <g fill="none" stroke="#202020" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round">
+    <rect x="120" y="15" width="172" height="206"/>
+    <polyline points="62,32 120,32"/>
+    <polyline points="62,56 120,56"/>
+    <polyline points="62,80 120,80"/>
+    <polyline points="62,104 120,104"/>
+    <polyline points="62,128 120,128"/>
+    <polyline points="62,152 120,152"/>
+    <polyline points="62,176 120,176"/>
+    <polyline points="62,200 120,200"/>
+    <polyline points="164,221 164,252"/>
+    <polyline points="205,221 205,252"/>
+    <polyline points="245,221 245,252"/>
+    <polyline points="292,102 309,102"/>
+    <polyline points="292,179 337,179"/>
+    <circle cx="296" cy="179" r="4" fill="white"/>
+  </g>
+  <g fill="#202020" font-family="Times New Roman, SimSun, serif">
+    <text x="206" y="86" text-anchor="middle" font-size="17">8 选 1</text>
+    <text x="206" y="109" text-anchor="middle" font-size="17">数据选择器</text>
+    <text x="52" y="37" text-anchor="end" font-size="17">1</text>
+    <text x="131" y="37" text-anchor="start" font-size="15" font-style="italic">D<tspan baseline-shift="sub" font-size="70%">0</tspan></text>
+    <text x="52" y="61" text-anchor="end" font-size="17">1</text>
+    <text x="131" y="61" text-anchor="start" font-size="15" font-style="italic">D<tspan baseline-shift="sub" font-size="70%">1</tspan></text>
+    <text x="52" y="85" text-anchor="end" font-size="17">0</text>
+    <text x="131" y="85" text-anchor="start" font-size="15" font-style="italic">D<tspan baseline-shift="sub" font-size="70%">2</tspan></text>
+    <text x="52" y="109" text-anchor="end" font-size="17">1</text>
+    <text x="131" y="109" text-anchor="start" font-size="15" font-style="italic">D<tspan baseline-shift="sub" font-size="70%">3</tspan></text>
+    <text x="52" y="133" text-anchor="end" font-size="17">1</text>
+    <text x="131" y="133" text-anchor="start" font-size="15" font-style="italic">D<tspan baseline-shift="sub" font-size="70%">4</tspan></text>
+    <text x="52" y="157" text-anchor="end" font-size="17">0</text>
+    <text x="131" y="157" text-anchor="start" font-size="15" font-style="italic">D<tspan baseline-shift="sub" font-size="70%">5</tspan></text>
+    <text x="52" y="181" text-anchor="end" font-size="17">0</text>
+    <text x="131" y="181" text-anchor="start" font-size="15" font-style="italic">D<tspan baseline-shift="sub" font-size="70%">6</tspan></text>
+    <text x="52" y="205" text-anchor="end" font-size="17">0</text>
+    <text x="131" y="205" text-anchor="start" font-size="15" font-style="italic">D<tspan baseline-shift="sub" font-size="70%">7</tspan></text>
+    <text x="164" y="270" text-anchor="middle" font-size="17" font-style="italic">A</text>
+    <text x="164" y="214" text-anchor="middle" font-size="14" font-style="italic">S<tspan baseline-shift="sub" font-size="70%">2</tspan></text>
+    <text x="205" y="270" text-anchor="middle" font-size="17" font-style="italic">B</text>
+    <text x="205" y="214" text-anchor="middle" font-size="14" font-style="italic">S<tspan baseline-shift="sub" font-size="70%">1</tspan></text>
+    <text x="245" y="270" text-anchor="middle" font-size="17" font-style="italic">C</text>
+    <text x="245" y="214" text-anchor="middle" font-size="14" font-style="italic">S<tspan baseline-shift="sub" font-size="70%">0</tspan></text>
+    <text x="313" y="106" text-anchor="start" font-size="17" font-style="italic">L</text>
+    <text x="350" y="183" text-anchor="start" font-size="17">0</text>
+    <text x="286" y="171" text-anchor="end" font-size="15" font-style="italic">E</text>
+  </g>
+</svg>
