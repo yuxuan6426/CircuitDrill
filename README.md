@@ -1,9 +1,9 @@
 **简体中文** · [English](README.en.md)　/　[练习](https://yuxuan6426.github.io/CircuitDrill/) · [查题指南](https://yuxuan6426.github.io/CircuitDrill/guide/) · [Agent](AGENTS.md)
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="public/guide/assets/cover-zh-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="public/guide/assets/cover-zh-light.svg">
-  <img src="public/guide/assets/cover-zh-light.svg" width="100%" alt="CircuitDrill 电子线路训练 · 8.16 全加器的三路输入时序">
+  <source media="(prefers-color-scheme: dark)" srcset="docs/reuse/cover-zh-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="docs/reuse/cover-zh-light.svg">
+  <img src="docs/reuse/cover-zh-light.svg" width="100%" alt="CircuitDrill 电子线路训练 · 8.16 全加器的三路输入时序">
 </picture>
 
 # CircuitDrill · 电子线路
@@ -58,11 +58,11 @@ node cli.mjs show 8.16 grading
 ## 本地运行与维护
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="public/guide/assets/flow-zh-dark.svg">
-  <img src="public/guide/assets/flow-zh-light.svg" width="100%" alt="课程材料生成一份题库，供浏览器、离线命令和检索目录使用">
+  <source media="(prefers-color-scheme: dark)" srcset="docs/reuse/flow-zh-dark.svg">
+  <img src="docs/reuse/flow-zh-light.svg" width="100%" alt="课程材料生成一份题库，供浏览器、离线命令和检索目录使用">
 </picture>
 
-开发网页需要 Node.js 24。在仓库根目录运行 `npm ci`、`npm run dev`，再访问[本地练习页](http://127.0.0.1:5173/CircuitDrill/)。用 `npm run verify` 检查生成文件、测试并构建 `dist/`，用 `npm run preview` 预览[查题指南](http://127.0.0.1:5173/CircuitDrill/guide/)。
+开发网页需要 Node.js 24。在仓库根目录运行 `npm ci`、`npm run dev`，再访问[本地练习页](http://127.0.0.1:5173/CircuitDrill/)。用 `npm run verify` 检查生成文件、测试并构建 `dist/`，用 `npm run preview` 预览练习。产品页与练习成品在独立的 [gh-pages 分支](https://github.com/yuxuan6426/CircuitDrill/tree/gh-pages)维护。
 
 - [题源与维护](docs/workspace.md) · 课堂改动、题图出处、生成命令与发布路径。
 - [离线查询说明](docs/agent.md) · 输入、返回字段、出处引用和错误处理。

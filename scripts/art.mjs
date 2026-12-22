@@ -24,7 +24,7 @@ const palettes = {
     blue: "#83D4FA",
   },
 };
-const dir = new URL("../public/guide/assets/", import.meta.url);
+const dir = new URL("../docs/reuse/", import.meta.url);
 if (write) await mkdir(dir, { recursive: true });
 const geometry = (x, y, w, h) => `x="${x}" y="${y}" width="${w}" height="${h}"`;
 function svg(p, w, h, label, body) {

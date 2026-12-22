@@ -1,9 +1,9 @@
 **English** · [简体中文](README.md)　/　[Practice](https://yuxuan6426.github.io/CircuitDrill/) · [Interactive guide](https://yuxuan6426.github.io/CircuitDrill/guide/?lang=en) · [Agent instructions](AGENTS.md)
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="public/guide/assets/cover-en-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="public/guide/assets/cover-en-light.svg">
-  <img src="public/guide/assets/cover-en-light.svg" width="100%" alt="CircuitDrill · Three input traces for the full adder in exercise 8.16">
+  <source media="(prefers-color-scheme: dark)" srcset="docs/reuse/cover-en-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="docs/reuse/cover-en-light.svg">
+  <img src="docs/reuse/cover-en-light.svg" width="100%" alt="CircuitDrill · Three input traces for the full adder in exercise 8.16">
 </picture>
 
 # CircuitDrill · Electronic circuits practice
@@ -58,11 +58,11 @@ Practice key results, work on paper, check misconceptions or revisit mistakes. P
 ## Run and maintain the site
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="public/guide/assets/flow-en-dark.svg">
-  <img src="public/guide/assets/flow-en-light.svg" width="100%" alt="Course materials feed one bank shared by the browser app, offline CLI and directory">
+  <source media="(prefers-color-scheme: dark)" srcset="docs/reuse/flow-en-dark.svg">
+  <img src="docs/reuse/flow-en-light.svg" width="100%" alt="Course materials feed one bank shared by the browser app, offline CLI and directory">
 </picture>
 
-With Node.js 24, run `npm ci` and `npm run dev` from the root to open [local practice](http://127.0.0.1:5173/CircuitDrill/). Run `npm run verify` to check generated files, test and build `dist/`. Use `npm run preview` for the [local guide](http://127.0.0.1:5173/CircuitDrill/guide/?lang=en).
+With Node.js 24, run `npm ci` and `npm run dev` from the root to open [local practice](http://127.0.0.1:5173/CircuitDrill/). Run `npm run verify` to check generated files, test and build `dist/`. Use `npm run preview` for the practice app. The [gh-pages branch](https://github.com/yuxuan6426/CircuitDrill/tree/gh-pages) hosts the guide and the published app.
 
 - [Sources and maintenance](docs/workspace.en.md) covers classroom changes, figure provenance, generation and deployment.
 - [Offline retrieval](docs/agent.en.md) covers commands, response fields, citations and errors.

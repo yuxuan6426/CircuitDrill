@@ -22,10 +22,6 @@ const required = [
   "llms-full.txt",
   "questions.json",
   "questions.schema.json",
-  "guide/index.html",
-  "guide/entries.js",
-  "guide/styles.css",
-  "guide/app.js",
 ];
 for (const name of required)
   assert.equal(read("dist/" + name), read("public/" + name), name);
@@ -50,6 +46,7 @@ const verifyPath = (link, base = site) => {
     const rel =
       u.pathname.slice(prefix.pathname.length) +
       (u.pathname.endsWith("/") ? "index.html" : "");
+    if (rel === "guide/index.html") return; // served only from gh-pages
     assert.ok(statSync(new URL("dist/" + rel, root)).isFile(), u.href);
     if (u.searchParams.has("q"))
       assert.ok(
@@ -68,7 +65,7 @@ const verifyPath = (link, base = site) => {
       );
   }
 };
-for (const file of ["index.html", "guide/index.html"]) {
+for (const file of ["index.html"]) {
   const html = read("dist/" + file);
   for (const [, url] of html.matchAll(/\b(?:href|src)="([^"]+)"/gu))
     verifyPath(url, site + file);
@@ -84,8 +81,8 @@ for (const item of catalog) verifyPath(item.practice);
 for (const lang of ["zh", "en"])
   for (const theme of ["light", "dark"])
     for (const kind of ["cover", "flow"]) {
-      const name = "guide/assets/" + kind + "-" + lang + "-" + theme + ".svg";
-      assert.equal(read("dist/" + name), read("public/" + name));
+      const name = "docs/reuse/" + kind + "-" + lang + "-" + theme + ".svg";
+      assert.match(read(name), /<svg/);
     }
 assert.ok(read("dist/index.html").includes("/CircuitDrill/agent.json"));
 console.log(

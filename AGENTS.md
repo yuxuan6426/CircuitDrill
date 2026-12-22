@@ -16,6 +16,6 @@ Use the repository root, Node.js 24 and the tracked bank. No package installatio
 ## 修改 / Maintain
 
 - Read [source notes](docs/workspace.en.md) and [贡献约定](CONTRIBUTING.md). Edit `sources/` before regenerating. Preserve IDs, question identity, edition semantics, local storage key `circuitdrill.v1` and unfinished sessions. An ID is a string, never a floating-point number.
-- Keep the practice root `/CircuitDrill/`, question link `?q=8.16`, and guide `/CircuitDrill/guide/`. The English guide accepts `?lang=en`. Use the existing Pages workflow.
-- From a fresh checkout run `npm ci`. After a source change run `npm run bank` and `npm run agent:sync`. For art changes use `npm run art:sync`. Review generated diffs and run `npm run verify`. Check both README files and the deployed paths in `dist/`.
+- Keep the practice root `/CircuitDrill/`, question link `?q=8.16`, and guide `/CircuitDrill/guide/`. The English guide accepts `?lang=en`. Publish only from the root of `gh-pages`. The main workflow validates the practice app. See [publication steps](docs/workspace.en.md).
+- From a fresh checkout run `npm ci`. After a source change run `npm run bank` and `npm run agent:sync`. For art changes use `npm run art:sync`. Review generated diffs and run `npm run verify`. Check both README files and the practice build in `dist/`.
 - Repository metadata proposals live in [.github/repository.json](.github/repository.json). A file edit alone does not change GitHub settings. Keep classroom scans, private paths and personal records out of changes.

@@ -13,10 +13,10 @@ npm run agent:sync
 npm run verify
 ```
 
-改图时执行 `npm run art:sync`，复核中文与英文、浅色与深色。运行 `npm run preview` 检查练习主页、`?q=9.2` 两张题图、`guide/?lang=en` 的搜索复制和 `agent.json`。项目路径区分大小写。提交前核对实际差异，附用例和验证结果。
+改图时执行 `npm run art:sync`，复核中文与英文、浅色与深色。运行 `npm run preview` 检查练习主页、`?q=9.2` 两张题图、`agent.json`。在 `gh-pages` 单独测试 `guide/?lang=en` 的搜索与复制。项目路径区分大小写。提交前核对实际差异，附用例和验证结果。
 
 ## Review a change
 
 Identify the exercise, its source, any classroom adaptation and the specific step you changed. Keep the three answer views, IDs, figures and English search titles aligned. Update chapter and count tests when adding exercises. Protect active sessions, imported banks and browser backups. Exclude private scans, names and machine-specific files.
 
-Use the commands above with Node.js 24. Regenerate artwork with `npm run art:sync` after editing the generator. Check both themes and languages. Preview the practice root, 9.2 with two figures, the English guide and the JSON endpoint. Describe the observed result and any untested prerequisites.
+Use the commands above with Node.js 24. Regenerate artwork with `npm run art:sync` after editing the generator. Check both themes and languages. Preview the practice root, 9.2 with two figures and the JSON endpoint. Check the English guide separately on `gh-pages`. Describe the observed result and any untested prerequisites.

@@ -21,6 +21,10 @@ import rehypeKatex from "rehype-katex";
 import "katex/dist/katex.min.css";
 import "./academic.css";
 import { Store, useStore } from "./store";
+const guideUrl =
+  location.hostname === "yuxuan6426.github.io"
+    ? import.meta.env.BASE_URL + "guide/"
+    : "https://yuxuan6426.github.io/CircuitDrill/guide/";
 import {
   answer,
   bank,
@@ -415,7 +419,7 @@ function App() {
       <main inert={!!detail}>
         <header>
           <span>电子线路 / {nav.find((n) => n[0] === page)?.[1]}</span>
-          <a href={import.meta.env.BASE_URL + "guide/"}>查题与 Agent 指南 ↗</a>
+          <a href={guideUrl}>试全加器 · 查题 ↗</a>
         </header>
         {error && (
           <div role="alert" className="alert">
@@ -1139,9 +1143,7 @@ function App() {
         )}
         <footer>
           <span>CircuitDrill · 电子线路训练</span>
-          <a href={import.meta.env.BASE_URL + "guide/"}>
-            离线查题 · Agent 指南
-          </a>
+          <a href={guideUrl}>试全加器 · 离线查题</a>
         </footer>
       </main>
       {detail && (
