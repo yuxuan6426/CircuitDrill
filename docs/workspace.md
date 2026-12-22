@@ -1,5 +1,7 @@
 # 题源与维护
 
+[English](workspace.en.md) · [练习说明](../README.md) · [离线检索](agent.md)
+
 教材为梁明理、孙尽尧等《电子线路》（第六版），高等教育出版社。题号按课程清单和课堂板书，题面保留原件的条件、参数和小问。题目页末尾可展开题源与课程要求。[出版社书目及目录](https://xuanshu.hep.com.cn/front/book/findBookDetails?bookId=5c4752eef18f967ee7f37dea)
 
 | 章节 | 核对原件 | 题图 |
@@ -19,7 +21,9 @@
 
 1. 在 `sources/questions.json` 维护原题、可选题图、速刷检查点、易错辨析和引用出处。
 2. 在 `sources/grading/<题号>.md` 维护答题卡式标准答案，在 `sources/homework/<题号>.md` 维护课程作业写法，在 `sources/solutions/<题号>.md` 维护详细推导和阅卷要点。图放在 `public/figures/`，正文引用使用相对路径。
-3. 运行 `npm run bank`、`npm run lint`、`npm test`、`npm run build`，将源文件与生成的 `src/data/bank.json` 同步提交。
-4. GitHub Actions 构建并发布 `main` 到项目子路径 `/CircuitDrill/`。
+3. 在 `sources/index.en.json` 维护英文检索名。使用 Node.js 24，首次运行 `npm ci`。修改题库后运行 `npm run bank` 和 `npm run agent:sync`，核对生成的 `src/data/bank.json`、根目录检索文件与 `public/` 中的副本。只改图时用 `npm run art:sync` 生成两种语言、两种主题的头图与结构图。运行 `npm run verify`，复核差异后将源文件与生成文件同步提交。
+4. GitHub Actions 从 `main` 构建 `dist/` 并发布到 `/CircuitDrill/`。用 `npm run preview` 检查首页、题号链接、`guide/?lang=en` 及根目录的文本与 JSON。发布后逐项核对线上内容。[仓库元数据](../.github/repository.json)记录建议值，GitHub 设置需单独维护。
 
 前端以本地存储保存训练状态。题库从 JSON 元数据和 Markdown 解答生成，KaTeX 渲染公式，数字电路的真值表使用可横向滚动的 HTML 表格。
+
+目录只包含检索信息。公开练习页本身含完整参考答案。保留题号、会话、浏览器存储键和自定义题库。通过公开题号进入时只展示对应公开版本，题面标识和当前题库不符时禁用练习按钮。

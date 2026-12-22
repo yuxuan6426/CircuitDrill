@@ -1,7 +1,7 @@
 import { Overview } from "./Overview";
 import { StatsDetails } from "./StatsDetails";
 import { createRoot } from "react-dom/client";
-import { useId, useState } from "react";
+import { useEffect, useId, useState } from "react";
 import {
   BookOpen,
   ArrowRight,
@@ -23,6 +23,7 @@ import "./academic.css";
 import { Store, useStore } from "./store";
 import {
   answer,
+  bank,
   key,
   stats,
   start,
@@ -219,12 +220,46 @@ const defaults: Config = {
 };
 function App() {
   const { state: s, update, error } = useStore();
+  const [requested] = useState(() =>
+    new URL(location.href).searchParams.get("q"),
+  );
   const [page, setPage] = useState(
     s.session && !s.session.finished ? "drill" : "overview",
   );
   const [config, setConfig] = useState<Config>(defaults);
-  const [detail, setDetail] = useState<Question | null>(null);
-  const [message, setMessage] = useState("");
+  // Public question links must never silently substitute a custom bank.
+  const [detail, setDetail] = useState<Question | null>(() =>
+    requested ? (bank.questions.find((q) => q.id === requested) ?? null) : null,
+  );
+  const [message, setMessage] = useState(
+    requested && !detail ? "公开题库没有这个题号，请在题库模块核对。" : "",
+  );
+  const matchesActiveBank =
+    detail &&
+    s.bank.questions.some(
+      (q) => q.id === detail.id && q.source.identity === detail.source.identity,
+    );
+  function closeDetail() {
+    setDetail(null);
+    const url = new URL(location.href);
+    if (url.searchParams.has("q")) {
+      url.searchParams.delete("q");
+      history.replaceState(history.state, "", url);
+    }
+  }
+  useEffect(() => {
+    if (!detail) return;
+    const previous = document.activeElement;
+    const onKey = (e: KeyboardEvent) => {
+      if (e.key === "Escape") closeDetail();
+    };
+    document.addEventListener("keydown", onKey);
+    return () => {
+      document.removeEventListener("keydown", onKey);
+      if (previous instanceof HTMLElement && previous.isConnected)
+        previous.focus();
+    };
+  }, [detail]);
   const [search, setSearch] = useState("");
   const [wrongMode, setWrongMode] = useState(false);
   const [pending, setPending] = useState<ReturnType<typeof importData> | null>(
@@ -254,7 +289,7 @@ function App() {
       return;
     update(() => n);
     setPage("drill");
-    setDetail(null);
+    closeDetail();
     setMessage("");
   }
   const accuracy = st.attempts
@@ -341,7 +376,7 @@ function App() {
   }
   return (
     <div className="app">
-      <aside aria-label="站点导航">
+      <aside aria-label="站点导航" inert={!!detail}>
         <a
           className="brand"
           href="#"
@@ -378,9 +413,10 @@ function App() {
           <small>专注每一次提取与回忆。</small>
         </div>
       </aside>
-      <main>
+      <main inert={!!detail}>
         <header>
           <span>电子线路 / {nav.find((n) => n[0] === page)?.[1]}</span>
+          <a href={import.meta.env.BASE_URL + "guide/"}>查题与 Agent 指南 ↗</a>
         </header>
         {error && (
           <div role="alert" className="alert">
@@ -1104,10 +1140,15 @@ function App() {
             </section>
           </>
         )}
-        <footer>CircuitDrill · 电子线路训练</footer>
+        <footer>
+          <span>CircuitDrill · 电子线路训练</span>
+          <a href={import.meta.env.BASE_URL + "guide/"}>
+            离线查题 · Agent 指南
+          </a>
+        </footer>
       </main>
       {detail && (
-        <div className="modal-backdrop" onClick={() => setDetail(null)}>
+        <div className="modal-backdrop" onClick={closeDetail}>
           <section
             role="dialog"
             aria-modal="true"
@@ -1115,23 +1156,29 @@ function App() {
             className="modal"
             onClick={(e) => e.stopPropagation()}
           >
-            <button className="modal-close" onClick={() => setDetail(null)}>
+            <button autoFocus className="modal-close" onClick={closeDetail}>
               关闭 ×
             </button>
             <small>{exerciseNumber(detail)}</small>
             <Prompt q={detail} />
             <Reference q={detail} profile={s.settings.profile} />
-            <button
-              className="primary"
-              onClick={() =>
-                launch(
-                  { ...defaults, profile: s.settings.profile, length: 1 },
-                  detail.id,
-                )
-              }
-            >
-              练习这一题
-            </button>
+            {matchesActiveBank ? (
+              <button
+                className="primary"
+                onClick={() =>
+                  launch(
+                    { ...defaults, profile: s.settings.profile, length: 1 },
+                    detail.id,
+                  )
+                }
+              >
+                练习这一题
+              </button>
+            ) : (
+              <p>
+                此链接指向公开题库，和当前本地题库不一致。仅供查阅，原学习记录保持不变。
+              </p>
+            )}
             <QuestionSource q={detail} />
           </section>
         </div>

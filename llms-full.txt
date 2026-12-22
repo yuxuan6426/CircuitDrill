@@ -1,0 +1,50 @@
+# CircuitDrill · 电子线路训练
+
+> Look up circuit exercises in Chinese or English, cite the assigned version and reveal one answer view only when asked. The original course content is in Chinese.
+
+- [Practice](https://yuxuan6426.github.io/CircuitDrill/)
+- [Agent guide](https://yuxuan6426.github.io/CircuitDrill/guide/?lang=en)
+- [Repository](https://github.com/yuxuan6426/CircuitDrill)
+- [Instructions](https://raw.githubusercontent.com/yuxuan6426/CircuitDrill/main/AGENTS.md)
+- [CLI contract and expected outputs](https://yuxuan6426.github.io/CircuitDrill/agent.json)
+- [Question directory without answers](https://yuxuan6426.github.io/CircuitDrill/questions.json)
+- [Directory schema](https://yuxuan6426.github.io/CircuitDrill/questions.schema.json)
+- [Reusable task](https://raw.githubusercontent.com/yuxuan6426/CircuitDrill/main/skills/circuitdrill/SKILL.md)
+- [Source and rights notes](https://github.com/yuxuan6426/CircuitDrill/blob/main/docs/workspace.en.md)
+- [Complete retrieval guide](https://yuxuan6426.github.io/CircuitDrill/llms-full.txt)
+
+From a checkout with Node.js 24, run node cli.mjs show 8.16 offline. Default output has the classroom prompt, source and figure references only. No packages or network needed.
+默认只取题面、题图与出处。按课堂要求核对题号，用户明确要求时再选一种解答。保留教材和课程材料的权利说明。
+
+## Retrieve and cite
+
+1. Run node cli.mjs list ch08 or node cli.mjs search "full adder". Treat IDs as strings, including 8-extra. Search checks IDs, chapter codes and names, bilingual titles and tags. An empty set is valid.
+2. Run node cli.mjs show 8.16. Cite question.source.page and question.id. For 8.16 the class requires a full adder, while the listed textbook page supplies the component constraints. Check each figures[].file under public/.
+3. Only if requested, append grading (short marking answer), homework (worked assignment) or solution (full derivation). Cite answer.origin. Do not reveal other versions. Never guess missing figures or a missing ID.
+4. Exit 0 returns JSON on stdout. For errors parse stderr, report the code, and stop. Do not use private history or upload student data.
+5. For local maintenance, edit sources/questions.json, the matching Markdown sources and sources/index.en.json. Run npm run bank, npm run agent:sync, npm run verify. The checked-in bank is generated.
+6. The MIT code license does not relicense textbook figures, problem statements or coursework. Refer to the source for each item. No mass redistribution of the question bank is implied.
+
+## Exercise directory · 题号与出处
+
+- [1.5 · 理想二极管限幅电路（a、c） / Ideal diode limiter waveforms (a, c)](https://yuxuan6426.github.io/CircuitDrill/?q=1.5) — 梁明理、孙尽尧等《电子线路》（第六版），第 40–41 页
+- [1.8 · 求各电路的电流和电压 / Diode currents and voltages](https://yuxuan6426.github.io/CircuitDrill/?q=1.8) — 梁明理、孙尽尧等《电子线路》（第六版），第 41 页
+- [1.9 · 稳压管稳压电路 / Zener diode voltage regulator](https://yuxuan6426.github.io/CircuitDrill/?q=1.9) — 梁明理、孙尽尧等《电子线路》（第六版），第 41 页
+- [1.14 · 由电极电位推断三极管类型 / Identify a bipolar transistor from terminal voltages](https://yuxuan6426.github.io/CircuitDrill/?q=1.14) — 梁明理、孙尽尧等《电子线路》（第六版），第 42 页
+- [2.9 · 集电极与发射极双路输出 / BJT small-signal model, dual outputs, gain and resistance](https://yuxuan6426.github.io/CircuitDrill/?q=2.9) — 梁明理、孙尽尧等《电子线路》（第六版），第 92 页
+- [3.2 · 反相加法器的电阻设计 / Inverting summing amplifier resistor design · op amp](https://yuxuan6426.github.io/CircuitDrill/?q=3.2) — 第 3 章课堂手写作业 3.2
+- [3.3 · 同相加法器的输入权重 / Non-inverting summing amplifier input weights · op amp](https://yuxuan6426.github.io/CircuitDrill/?q=3.3) — 第 3 章课堂手写作业 3.3
+- [3.9 · 三级运放的波形与工作区 / Three op amp stages, comparator and follower waveforms](https://yuxuan6426.github.io/CircuitDrill/?q=3.9) — 第 3 章课堂手写作业 3.9
+- [3.12 · 两级反相运放的传递式 / Two-stage inverting subtractor · op amp](https://yuxuan6426.github.io/CircuitDrill/?q=3.12) — 第 3 章课堂手写作业 3.12
+- [7.2 · 十进制数转换为二进制数和十六进制数 / Decimal to binary and hexadecimal conversion](https://yuxuan6426.github.io/CircuitDrill/?q=7.2) — 梁明理、孙尽尧等《电子线路》（第六版），第 217 页
+- [7.4 · 根据反演规则求反函数 / Boolean complement by inversion](https://yuxuan6426.github.io/CircuitDrill/?q=7.4) — 梁明理、孙尽尧等《电子线路》（第六版），第 217–218 页
+- [7.5 · 用真值表证明分配律 / Distributive law by truth table](https://yuxuan6426.github.io/CircuitDrill/?q=7.5) — 梁明理、孙尽尧等《电子线路》（第六版），第 218 页
+- [7.7 · 展开为最小项表达式 / Boolean minterm expansion](https://yuxuan6426.github.io/CircuitDrill/?q=7.7) — 梁明理、孙尽尧等《电子线路》（第六版），第 218 页
+- [8.2 · 分析图 P8.2 的逻辑功能 / Logic functions from a gate circuit](https://yuxuan6426.github.io/CircuitDrill/?q=8.2) — 梁明理、孙尽尧等《电子线路》（第六版），第 247 页
+- [8.6 · 比较两个两位无符号数 / Unsigned two-bit comparator, x > y](https://yuxuan6426.github.io/CircuitDrill/?q=8.6) — 梁明理、孙尽尧等《电子线路》（第六版），第 247 页
+- [8.13 · 用 8 选 1 数据选择器实现逻辑（a） / 8-to-1 multiplexer design (a)](https://yuxuan6426.github.io/CircuitDrill/?q=8.13) — 梁明理、孙尽尧等《电子线路》（第六版），第 248 页，课堂板书指定（a）
+- [8.16 · 用 74138 和与非门实现一位全加器 / One-bit full adder with a 74138 decoder and NAND gates](https://yuxuan6426.github.io/CircuitDrill/?q=8.16) — 课堂板书第 8.16 题，沿用教材第 248 页器件要求
+- [8-extra · 主裁判表决 / Referee voting circuit · supplemental exercise](https://yuxuan6426.github.io/CircuitDrill/?q=8-extra) — 第 8 章手写课堂单附题
+- [9.2 · 基本 R-S 触发器波形 / Basic R-S latch waveforms](https://yuxuan6426.github.io/CircuitDrill/?q=9.2) — 梁明理、孙尽尧等《电子线路》（第六版），教材第 288 页，图 P9.1、P9.2
+- [9.5 · 同步 R-S 触发器波形 / Clocked R-S flip-flop waveforms](https://yuxuan6426.github.io/CircuitDrill/?q=9.5) — 梁明理、孙尽尧等《电子线路》（第六版），题干第 288 页，图 P9.5 第 289 页
+- [9.6 · 主从 J-K 触发器波形 / Master–slave J-K flip-flop waveforms](https://yuxuan6426.github.io/CircuitDrill/?q=9.6) — 梁明理、孙尽尧等《电子线路》（第六版），题干第 288 页，图 P9.6 第 289 页

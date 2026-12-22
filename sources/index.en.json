@@ -1,0 +1,23 @@
+{
+  "1.5": "Ideal diode limiter waveforms (a, c)",
+  "1.8": "Diode currents and voltages",
+  "1.9": "Zener diode voltage regulator",
+  "1.14": "Identify a bipolar transistor from terminal voltages",
+  "2.9": "BJT small-signal model, dual outputs, gain and resistance",
+  "3.2": "Inverting summing amplifier resistor design · op amp",
+  "3.3": "Non-inverting summing amplifier input weights · op amp",
+  "3.9": "Three op amp stages, comparator and follower waveforms",
+  "3.12": "Two-stage inverting subtractor · op amp",
+  "7.2": "Decimal to binary and hexadecimal conversion",
+  "7.4": "Boolean complement by inversion",
+  "7.5": "Distributive law by truth table",
+  "7.7": "Boolean minterm expansion",
+  "8.2": "Logic functions from a gate circuit",
+  "8.6": "Unsigned two-bit comparator, x > y",
+  "8.13": "8-to-1 multiplexer design (a)",
+  "8.16": "One-bit full adder with a 74138 decoder and NAND gates",
+  "8-extra": "Referee voting circuit · supplemental exercise",
+  "9.2": "Basic R-S latch waveforms",
+  "9.5": "Clocked R-S flip-flop waveforms",
+  "9.6": "Master–slave J-K flip-flop waveforms"
+}

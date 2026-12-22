@@ -1,0 +1,291 @@
+<!doctype html>
+<html lang="zh-CN" data-theme="light">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>CircuitDrill · 查题与 Agent 指南</title>
+    <meta
+      name="description"
+      content="按题号或知识点检索电子线路作业，核对课堂题源，用离线命令按需读取一种解答。"
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <script defer src="entries.js"></script>
+    <script defer src="app.js"></script>
+  </head>
+  <body>
+    <a class="skip" href="#lookup" data-i18n="skip">跳到查题</a>
+    <header>
+      <div class="wrap mast">
+        <a class="brand" href="../" data-practice>
+          <svg width="39" height="30" viewBox="0 0 42 30" aria-hidden="true">
+            <path
+              d="M1 15H12V6L29 15L12 24V15M29 5V25M29 15H41"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2.4"
+            />
+            <circle cx="29" cy="15" r="3.3" fill="var(--signal)" />
+          </svg>
+          CircuitDrill
+        </a>
+        <div class="nav">
+          <a href="../" data-practice data-i18n="practice">回到练习</a
+          ><a href="https://github.com/yuxuan6426/CircuitDrill">GitHub ↗</a>
+          <button id="lang" type="button">EN</button>
+          <button id="theme" type="button" data-i18n="dark">深色</button>
+        </div>
+      </div>
+    </header>
+    <main class="wrap">
+      <section class="hero">
+        <div class="intro">
+          <div class="label">
+            <span class="square"></span
+            ><span data-i18n="eyebrow">电子线路 / 查题与复习</span>
+          </div>
+          <h1>
+            <span data-i18n="head1">先自己推一遍。</span><br /><span
+              data-i18n="head2"
+              >再看哪一步出错。</span
+            >
+          </h1>
+          <p class="lede" data-i18n="lead">
+            按题号找到课堂用的那一版。只看题面，或按需对照阅卷答案、作业写法和完整推导。
+          </p>
+          <div class="links">
+            <a class="solid" href="#lookup" data-i18n="select"
+              >选题并生成指令 ↓</a
+            >
+            <button
+              class="outline"
+              id="copy-first"
+              type="button"
+              data-i18n="first"
+            >
+              复制 8.16 提示词
+            </button>
+          </div>
+          <p class="note" id="first-note" role="status" data-i18n="hint">
+            把提示词交给能运行本地命令的 AI 助手。
+          </p>
+        </div>
+        <article class="panel" aria-labelledby="sample">
+          <i class="corners" aria-hidden="true"></i>
+          <div class="panel-title">
+            <h2 id="sample" data-i18n="experiment">8.16　模拟一位全加器</h2>
+            <span class="mono">74138</span>
+          </div>
+          <p class="instruction" data-i18n="toggle">
+            切换 A、B 与进位输入 C，预测和位与进位。
+          </p>
+          <div class="board">
+            <div class="bits" id="bits">
+              <button type="button" data-pin="0" aria-pressed="true">
+                A <b>1</b>
+              </button>
+              <button type="button" data-pin="1" aria-pressed="false">
+                B <b>0</b>
+              </button>
+              <button type="button" data-pin="2" aria-pressed="true">
+                C <b>1</b>
+              </button>
+            </div>
+            <svg class="chip" viewBox="0 0 340 190" aria-hidden="true">
+              <g class="wires" stroke-width="1.8" fill="none">
+                <path d="M0 39H65M0 95H65M0 151H65" />
+              </g>
+              <rect
+                class="die"
+                x="65"
+                y="9"
+                width="124"
+                height="172"
+                stroke-width="2"
+              />
+              <path
+                d="M113 9a14 14 0 0 0 28 0"
+                class="wires"
+                fill="none"
+                stroke-width="1.6"
+              />
+              <g class="chip-text">
+                <text x="74" y="44">A₂</text>
+                <text x="74" y="100">A₁</text>
+                <text x="74" y="156">A₀</text>
+                <text
+                  x="134"
+                  y="99"
+                  text-anchor="middle"
+                  font-size="17"
+                  font-weight="700"
+                >
+                  3→8
+                </text>
+                <circle cx="78" cy="20" r="3" />
+              </g>
+              <g id="pins"></g>
+            </svg>
+          </div>
+          <div class="values">
+            <span id="pin-label" class="mono" aria-live="polite"></span>
+            <span class="mono" id="bits-out" aria-live="polite"
+              >S = ?　Cₒ = ?</span
+            >
+            <button
+              id="reveal"
+              type="button"
+              aria-pressed="false"
+              data-i18n="check"
+            >
+              核对输出
+            </button>
+          </div>
+          <div class="caption">
+            <span data-i18n="assume">译码器已使能，选中的输出为低电平。</span>
+            <a href="../?q=8.16" id="example" data-i18n="open">打开原题 ↗</a>
+          </div>
+        </article>
+      </section>
+      <section id="lookup" class="section">
+        <div class="ruler">
+          <span>01 / 02</span><span data-i18n="section1">按需查题</span
+          ><span class="line"></span><span class="mono">CLI</span>
+        </div>
+        <h2 data-i18n="query">把一道题交给 Agent</h2>
+        <p class="description" data-i18n="lookupHelp">
+          用中英文关键词、器件名或题号筛选。选好后，复制离线命令或一段可直接使用的提示词。
+        </p>
+        <div class="query-work">
+          <div class="selectors">
+            <label for="filter" data-i18n="filter">搜索题库</label>
+            <input
+              id="filter"
+              type="search"
+              maxlength="100"
+              placeholder="全加器 / 74138 / full adder"
+              autocomplete="off"
+            />
+            <div class="list-label">
+              <label for="exercise" data-i18n="item">选择题目</label
+              ><span id="match" role="status"></span>
+            </div>
+            <select id="exercise"></select>
+            <p class="source" id="source"></p>
+            <fieldset>
+              <legend data-i18n="view">读取范围</legend>
+              <div id="views">
+                <button
+                  type="button"
+                  data-view="question"
+                  aria-pressed="true"
+                  data-i18n="question"
+                >
+                  仅题面
+                </button>
+                <button
+                  type="button"
+                  data-view="grading"
+                  aria-pressed="false"
+                  data-i18n="grading"
+                >
+                  阅卷
+                </button>
+                <button
+                  type="button"
+                  data-view="homework"
+                  aria-pressed="false"
+                  data-i18n="homework"
+                >
+                  作业
+                </button>
+                <button
+                  type="button"
+                  data-view="solution"
+                  aria-pressed="false"
+                  data-i18n="solution"
+                >
+                  推导
+                </button>
+              </div>
+            </fieldset>
+            <p class="source" id="view-note"></p>
+            <a class="visit" href="../?q=8.16" id="visit" data-i18n="visit"
+              >在练习页查看本题 ↗</a
+            >
+          </div>
+          <div class="result">
+            <div class="bar">
+              <span class="label" data-i18n="command">离线命令</span
+              ><button id="copy-cli" type="button" data-i18n="copyCmd">
+                复制命令
+              </button>
+            </div>
+            <code id="cmd" dir="ltr"></code>
+            <div class="bar">
+              <span class="label" data-i18n="prompt">给 AI 助手的提示词</span
+              ><button id="copy-text" type="button" data-i18n="copyPrompt">
+                复制提示词
+              </button>
+            </div>
+            <p id="prompt" dir="auto"></p>
+            <div class="receipt" id="receipt" role="status"></div>
+          </div>
+        </div>
+      </section>
+      <section class="section" id="resources">
+        <div class="ruler">
+          <span>02 / 02</span><span data-i18n="section2">复用与出处</span
+          ><span class="line"></span><span class="mono">JSON</span>
+        </div>
+        <h2 data-i18n="resources">每次查题，都能追到来源</h2>
+        <div class="resource-grid">
+          <div>
+            <p class="description" data-i18n="why">
+              8.16 沿用教材第 248
+              页的器件要求，课堂板书把任务改成了全加器。引用时请同时给出题号、课堂要求与所用版本。
+            </p>
+            <p class="description" data-i18n="setup">
+              在仓库根目录使用 Node.js
+              24。查题无需安装依赖或连接网络，题面与解答保留中文原文。命令行不读取浏览器里的学习记录。
+            </p>
+            <a
+              id="manual"
+              href="https://github.com/yuxuan6426/CircuitDrill/blob/main/AGENTS.md"
+              data-i18n="manual"
+              >阅读 Agent 指南 ↗</a
+            >
+          </div>
+          <a id="full-diagram" href="assets/flow-zh-light.svg"
+            ><img
+              id="flow"
+              alt="同一份题库生成练习页、离线查询与检索目录"
+              src="assets/flow-zh-light.svg"
+              width="900"
+              height="402"
+          /></a>
+        </div>
+        <nav class="files" aria-label="Files">
+          <a href="../agent.json">agent.json</a>
+          <a href="../questions.json">questions.json</a>
+          <a href="../questions.schema.json">questions.schema.json</a>
+          <a href="../llms.txt">llms.txt</a>
+          <a href="../llms-full.txt">llms-full.txt</a>
+          <a
+            href="https://github.com/yuxuan6426/CircuitDrill/blob/main/skills/circuitdrill/SKILL.md"
+            >SKILL.md ↗</a
+          >
+        </nav>
+      </section>
+    </main>
+    <footer class="wrap">
+      <span data-i18n="rights"
+        >应用代码采用 MIT 许可。教材、题图与课堂材料的权利归各自权利人。</span
+      ><a
+        href="https://github.com/yuxuan6426/CircuitDrill/blob/main/docs/workspace.md"
+        id="credits"
+        data-i18n="notes"
+        >题源说明 ↗</a
+      >
+    </footer>
+  </body>
+</html>

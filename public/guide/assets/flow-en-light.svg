@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 402" width="900" height="402" role="img" aria-label="Source files feed one bank for practice, CLI and discovery.">
+<title>Source files feed one bank for practice, CLI and discovery.</title>
+<defs>
+ <pattern id="swiss-grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#F1F5F9" stroke-width="1.8"/></pattern>
+ <marker id="arrow" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#0F172A"/></marker>
+ <style>text{font-family:"Segoe UI","PingFang SC","Microsoft YaHei","Noto Sans SC",system-ui,sans-serif;fill:#0F172A}.mono{font-family:"Cascadia Code",Consolas,monospace}.muted{fill:#475569}.signal{fill:#C2410C}.navy{fill:#1E3A5F}</style>
+</defs>
+<rect width="900" height="402" fill="#FFFFFF"/><rect width="900" height="402" fill="url(#swiss-grid)"/>
+<rect x="1" y="1" width="898" height="400" fill="none" stroke="#0F172A" stroke-width="1.5"/>
+
+<text x="32" y="47" class="mono signal" font-weight="700" font-size="21">FIG. 02</text>
+<text x="155" y="47" font-size="25" font-weight="600">One bank, three ways to use it</text>
+<text x="864" y="47" class="mono muted" text-anchor="end" font-size="18">CIRCUITDRILL</text>
+<path d="M32 66H868" stroke="#CBD5E1" stroke-width="1.5"/>
+<rect x="33" y="165" width="210" height="122" stroke="#0F172A" stroke-width="1.5" fill="#FFFFFF"/>
+<text x="53" y="201" font-size="24" font-weight="600">Course files</text>
+<text x="53" y="236" font-size="20" class="muted">Questions</text>
+<text x="53" y="264" font-size="20" class="muted">Three answers</text>
+<rect x="319" y="165" width="214" height="122" stroke="#0F172A" stroke-width="2.2" fill="#FFF7ED"/>
+<path d="M316 179v-17h17M519 162h17v17M316 273v17h17M519 290h17v-17" stroke="#C2410C" stroke-width="4" fill="none"/>
+<text x="426" y="215" font-size="26" text-anchor="middle" font-weight="650">Shared bank</text>
+<text x="426" y="253" font-size="23" class="mono signal" text-anchor="middle">bank.json</text>
+<rect x="625" y="86" width="242" height="80" fill="#FFFFFF" stroke="#0F172A" stroke-width="1.5"/>
+ <text x="646" y="119" font-size="24" font-weight="600">Practice</text><text x="646" y="148" class="mono muted" font-size="20">?q=8.16</text>
+<rect x="625" y="186" width="242" height="80" fill="#FFFFFF" stroke="#0F172A" stroke-width="1.5"/>
+ <text x="646" y="219" font-size="24" font-weight="600">Offline lookup</text><text x="646" y="248" class="mono muted" font-size="20">cli.mjs show</text>
+<rect x="625" y="286" width="242" height="80" fill="#FFFFFF" stroke="#0F172A" stroke-width="1.5"/>
+ <text x="646" y="319" font-size="24" font-weight="600">Discovery</text><text x="646" y="348" class="mono muted" font-size="20">questions.json</text>
+<g fill="none" stroke="#0F172A" stroke-width="2.3" marker-end="url(#arrow)" stroke-linejoin="miter"><path d="M243 226H318"/><path d="M533 226H624"/><path d="M579 226V126H624"/><path d="M579 226V326H624"/></g>
+<circle cx="579" cy="226" r="4" fill="#0F172A"/>
+</svg>

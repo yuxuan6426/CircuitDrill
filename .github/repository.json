@@ -1,0 +1,17 @@
+{
+  "repository": "yuxuan6426/CircuitDrill",
+  "description": "电子线路查题与练习 · 先读题，再对照阅卷、作业或推导。Offline CLI for circuit exercises with source references and three answer views.",
+  "homepage": "https://yuxuan6426.github.io/CircuitDrill/",
+  "topics": [
+    "electronics",
+    "circuit-analysis",
+    "digital-logic",
+    "analog-electronics",
+    "electrical-engineering",
+    "practice-problems",
+    "physics-education",
+    "offline-first",
+    "ai-agents",
+    "github-pages"
+  ]
+}

@@ -6,6 +6,7 @@ const descriptions: Record<string, string> = {
   ch03: "加法器、比较器、跟随器和级联波形。",
   ch07: "数制转换、反函数、分配律与最小项。",
   ch08: "门电路分析、比较器、选择器、全加器与表决。",
+  ch09: "基本 R-S、同步 R-S 和主从 J-K 触发器波形。",
 };
 export function Overview({
   state,
@@ -27,7 +28,7 @@ export function Overview({
     <>
       <div className="page-heading">
         <h1>电子线路作业训练</h1>
-        <p>从二极管、运算放大器到组合逻辑，按作业章节练习。</p>
+        <p>从二极管、运算放大器到组合逻辑和时序电路，按作业章节练习。</p>
         <div className="heading-meta">
           {state.bank.categories.length} 个章节 <span>/</span>
           {extras

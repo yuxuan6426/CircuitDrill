@@ -10,8 +10,12 @@
     "typecheck": "tsc -b",
     "test": "vitest run",
     "bank": "node scripts/bank.mjs",
-    "lint": "prettier --check src scripts vite.config.ts",
-    "format": "prettier --write src scripts vite.config.ts"
+    "lint": "prettier --check src scripts vite.config.ts cli.mjs checks public/guide/app.js public/guide/styles.css",
+    "format": "prettier --write src scripts vite.config.ts cli.mjs checks public/guide/app.js public/guide/styles.css",
+    "agent:sync": "node scripts/sync-agent.mjs --write",
+    "agent:check": "node scripts/art.mjs && node scripts/sync-agent.mjs && node --test checks/agent.mjs",
+    "verify": "npm run agent:check && npm run lint && npm test && npm run build && node scripts/check-pages.mjs",
+    "art:sync": "node scripts/art.mjs --write"
   },
   "dependencies": {
     "katex": "^0.19.1",

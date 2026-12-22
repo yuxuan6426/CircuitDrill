@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-label="CircuitDrill · Read the question, then check each step. Three input traces for exercise 8.16.">
+<title>CircuitDrill · Read the question, then check each step. Three input traces for exercise 8.16.</title>
+<defs>
+ <pattern id="swiss-grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#F1F5F9" stroke-width="1.8"/></pattern>
+ <marker id="arrow" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#0F172A"/></marker>
+ <style>text{font-family:"Segoe UI","PingFang SC","Microsoft YaHei","Noto Sans SC",system-ui,sans-serif;fill:#0F172A}.mono{font-family:"Cascadia Code",Consolas,monospace}.muted{fill:#475569}.signal{fill:#C2410C}.navy{fill:#1E3A5F}</style>
+</defs>
+<rect width="1200" height="320" fill="#FFFFFF"/><rect width="1200" height="320" fill="url(#swiss-grid)"/>
+<rect x="1" y="1" width="1198" height="318" fill="none" stroke="#0F172A" stroke-width="1.5"/>
+
+<rect x="45" y="42" width="14" height="14" fill="#C2410C"/>
+<text x="74" y="56" class="mono navy" font-size="19" font-weight="600" letter-spacing="1.2">FIG. 01  /  ELECTRONIC CIRCUITS</text>
+<text x="39" y="158" font-size="86" letter-spacing="-3" font-weight="700">CircuitDrill</text>
+<text x="45" y="215" font-size="29" font-weight="500">Try the question. Check your steps.</text>
+<path d="M46 248H553" stroke="#CBD5E1" stroke-width="1.5"/>
+<text x="46" y="283" class="mono muted" font-size="20">node cli.mjs show <tspan class="signal" font-weight="700">8.16</tspan></text>
+<rect x="622" y="35" width="532" height="250" fill="#FFFFFF" stroke="#0F172A" stroke-width="2.2"/>
+<path d="M619 49v-17h17M1140 32h17v17M619 271v17h17M1140 288h17v-17" stroke="#C2410C" stroke-width="4" fill="none"/>
+<text x="652" y="70" font-size="21" font-weight="600">8.16   /   Full adder inputs</text>
+<text x="1120" y="70" text-anchor="end" class="mono signal" font-size="20" font-weight="700">ABC = 101</text>
+<rect x="961" y="84" width="51" height="171" fill="#FFF7ED"/>
+<path d="M706 86V251" stroke="#CBD5E1" stroke-dasharray="4 5"/><path d="M757 86V251" stroke="#CBD5E1" stroke-dasharray="4 5"/><path d="M808 86V251" stroke="#CBD5E1" stroke-dasharray="4 5"/><path d="M859 86V251" stroke="#CBD5E1" stroke-dasharray="4 5"/><path d="M910 86V251" stroke="#CBD5E1" stroke-dasharray="4 5"/><path d="M961 86V251" stroke="#CBD5E1" stroke-dasharray="4 5"/><path d="M1012 86V251" stroke="#CBD5E1" stroke-dasharray="4 5"/><path d="M1063 86V251" stroke="#CBD5E1" stroke-dasharray="4 5"/><path d="M1114 86V251" stroke="#CBD5E1" stroke-dasharray="4 5"/>
+<text x="666" y="121" class="mono navy" font-size="24">A</text><path d="M706 121h51V121h51V121h51V121h51V95h51V95h51V95h51V95h51" fill="none" stroke="#1E3A5F" stroke-width="3.2"/><text x="666" y="178" class="mono navy" font-size="24">B</text><path d="M706 178h51V178h51V152h51V152h51V178h51V178h51V152h51V152h51" fill="none" stroke="#1E3A5F" stroke-width="3.2"/><text x="666" y="235" class="mono navy" font-size="24">C</text><path d="M706 235h51V209h51V235h51V209h51V235h51V209h51V235h51V209h51" fill="none" stroke="#1E3A5F" stroke-width="3.2"/>
+<path d="M986.5 83V254" stroke="#C2410C" stroke-width="2" stroke-dasharray="3 4"/>
+<g fill="#C2410C" stroke="#FFFFFF" stroke-width="2"><circle cx="986.5" cy="95" r="6.2"/><circle cx="986.5" cy="178" r="6.2"/><circle cx="986.5" cy="209" r="6.2"/></g>
+<path d="M706 262H1114" marker-end="url(#arrow)" stroke="#0F172A" stroke-width="1.6"/><text x="1123" y="269" font-size="19" font-style="italic">t</text>
+</svg>

@@ -1,0 +1,17 @@
+# CircuitDrill · 电子线路训练
+
+> Look up circuit exercises in Chinese or English, cite the assigned version and reveal one answer view only when asked. The original course content is in Chinese.
+
+- [Practice](https://yuxuan6426.github.io/CircuitDrill/)
+- [Agent guide](https://yuxuan6426.github.io/CircuitDrill/guide/?lang=en)
+- [Repository](https://github.com/yuxuan6426/CircuitDrill)
+- [Instructions](https://raw.githubusercontent.com/yuxuan6426/CircuitDrill/main/AGENTS.md)
+- [CLI contract and expected outputs](https://yuxuan6426.github.io/CircuitDrill/agent.json)
+- [Question directory without answers](https://yuxuan6426.github.io/CircuitDrill/questions.json)
+- [Directory schema](https://yuxuan6426.github.io/CircuitDrill/questions.schema.json)
+- [Reusable task](https://raw.githubusercontent.com/yuxuan6426/CircuitDrill/main/skills/circuitdrill/SKILL.md)
+- [Source and rights notes](https://github.com/yuxuan6426/CircuitDrill/blob/main/docs/workspace.en.md)
+- [Complete retrieval guide](https://yuxuan6426.github.io/CircuitDrill/llms-full.txt)
+
+From a checkout with Node.js 24, run node cli.mjs show 8.16 offline. Default output has the classroom prompt, source and figure references only. No packages or network needed.
+默认只取题面、题图与出处。按课堂要求核对题号，用户明确要求时再选一种解答。保留教材和课程材料的权利说明。
